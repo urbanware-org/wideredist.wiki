@@ -15,9 +15,9 @@
 
 ## Required update for old versions
 
-In order to be able to continue using *WiDeRedist*, at least version **1.2.0** must be installed. Nevertheless, installing the <a href="https://github.com/urbanware-org/wideredist/releases/latest">latest version</a> is recommended.
+In order to be able to continue using *WiDeRedist*, at least version **1.2.0** must be installed as all versions below do not work anymore. Nevertheless, installing the <a href="https://github.com/urbanware-org/wideredist/releases/latest">latest version</a> is recommended.
 
-All versions below do not work anymore. The reason for that lies inside the server side script file. When running the server side script, it usually returns that the downloads have been completed successfully.
+The reason for the issue lies inside the server side script file. When running the server side script, it usually returns that the downloads have been completed successfully.
 
 However, some of those files are only a few kilobytes in size and therefore useless. The reason why the download is incorrectly considered successful is that `wget` downloads the wrong file, which succeeds.
 
