@@ -8,9 +8,9 @@
 
 ## Documentation
 
-*   [Installing](Installing)
-*   [Updating](Updating)
-*   [Uninstalling](Uninstalling)
+*   [Installing *WiDeRedist*](Installing-wideredist)
+*   [Updating *WiDeRedist*](Updating-wideredist)
+*   [Uninstalling *WiDeRedist*](Uninstalling-wideredist)
 
 [Top](#)
 
