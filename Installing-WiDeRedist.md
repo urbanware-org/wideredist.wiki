@@ -1,4 +1,4 @@
-# Installing WiDeRedist
+# Installing *WiDeRedist*
 
 **Table of contents**
 *   [Server side](#server-side)
