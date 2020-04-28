@@ -10,7 +10,6 @@
 
 *   [Installing *WiDeRedist*](Installing-wideredist)
 *   [Updating *WiDeRedist*](Updating-wideredist)
-*   [Uninstalling *WiDeRedist*](Uninstalling-wideredist)
 
 [Top](#)
 
