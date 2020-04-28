@@ -8,7 +8,11 @@
 
 ## Documentation
 
+Several how-tos can be found here:
 
+*   [Installing](Installing)
+*   [Updating](Updating)
+*   [Uninstalling](Uninstalling)
 
 [Top](#)
 
