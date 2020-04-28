@@ -13,7 +13,7 @@
 
 [Top](#)
 
-## Required update
+## Required update for old versions
 
 In order to be able to continue using *WiDeRedist*, at least version **1.2.0** must be installed. Nevertheless, installing the latest version is recommended.
 
