@@ -2,7 +2,6 @@
 
 **Table of contents**
 *   [Documentation](#documentation)
-*   [Required update](#required-update)
 
 ----
 
