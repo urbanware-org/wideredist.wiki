@@ -8,12 +8,12 @@
 
 ## Documentation
 
+### Installation and configuration
+
 *   [Installing *WiDeRedist*](Installing-wideredist)
 *   [Updating *WiDeRedist*](Updating-wideredist)
 
-[Top](#)
-
-## Required update for old versions
+### Required update for old versions
 
 In order to be able to continue using *WiDeRedist*, at least version **1.2.0** must be installed as all versions below do not work anymore. Nevertheless, installing the <a href="https://github.com/urbanware-org/wideredist/releases/latest">latest version</a> is recommended.
 
