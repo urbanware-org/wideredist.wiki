@@ -1,4 +1,4 @@
-# Installing *WiDeRedist* client
+# Installing the *WiDeRedist* client
 
 **Table of contents**
 *   [Requirements](#requirements)
@@ -8,9 +8,9 @@
 
 ## Requirements
 
-There are two requirements which should both be already pre-installed:
+There are two requirements which should both be already pre-installed on current *Windows* operating systems:
 
-*   *Windows Defender* (surprisingly)
+*   *Windows Defender*
 *   *PowerShell*
 
 [Top](#)
