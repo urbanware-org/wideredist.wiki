@@ -8,10 +8,10 @@
 
 ## Requirements
 
-Before [Client installation](Installing-wideredist-server)
+Before installing the *WiDeRedist* client, the corresponding [server](Installing-wideredist-server) must be installed and running.
 
 
-There are two requirements which should both be already pre-installed on current ***Windows*** operating systems:
+There are two software requirements which should both be already pre-installed on current ***Windows*** operating systems:
 
 *   *Windows Defender*
 *   *PowerShell*
