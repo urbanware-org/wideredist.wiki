@@ -2,7 +2,7 @@
 
 **Table of contents**
 *   [Requirements](#requirements)
-*   [Server side](#server-side)
+*   [Server installation](#server-installation)
 
 ----
 
@@ -15,12 +15,10 @@ The project does not have many requirements.
     *   The `rsync` package (maybe already pre-installed, depending on the distribution).
     *   The `wget` package (same here).
     *   The *Bash* shell (default in most distributions).
-*   ***Windows***:
-    *   The *Windows Defender* as well as the *PowerShell* which should both be already pre-installed.
 
 [Top](#)
 
-## Server side
+## Server installation
 
 First, the steps which are required on a *Linux* or *BSD* machine.
 
@@ -92,42 +90,5 @@ Finally, you may add a cronjob to `/etc/crontab` to automatically download the l
 ```
 
 Nevertheless, it is recommended to run the script manually once in a while as it returns if a newer version is available.
-
-[Top](#)
-
-## Client side
-
-Now the steps which are required on the *Windows* machine.
-
-### *DefenderUpdate* script
-
-The *PowerShell* script has been developed on *Windows Server 2016* and successfully tested on that operating system as well as *Windows 10* so far.
-
-Create two directories on your system (for example)
-
-*   `C:\Defender` (where the *Windows Defender* definitions will be stored in)
-*   `C:\Tools\WiDeRedist` (the directory that contains the script files)
-
-and copy the files `DefenderUpdate.ps1` as well as `Update.ini` into `C:\Tools\WiDeRedist`.
-
-Edit the file `Update.ini` and adjust the network settings (web server IP address and port).
-
-Then, run the *PowerShell* with **administrative privileges**. Inside that shell, execute the script as follows:
-
-```cmd
-powershell -ExecutionPolicy Bypass -Command C:\Tools\WiDeRedist\DefenderUpdate.ps1
-```
-
-In case the download fails, check the configuration of the web server as well as the network settings inside `Update.ini`.
-
-### Scheduled update task
-
-In order to automatically update the *Windows Defender* definitions, you may use the *Windows* task scheduler to setup the update cycles. Notice that the task must be executed with an account that has **administrative privileges** as well as the preference **Run whether user is logged on or not** enabled.
-
-For the task scheduler, the command to execute requires the full path to `powershell.exe`, so it looks like this:
-
-```cmd
-C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -Command C:\Tools\WiDeRedist\DefenderUpdate.ps1
-```
 
 [Top](#)
