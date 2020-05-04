@@ -7,11 +7,12 @@
 
 ## Documentation
 
-### Installation
+### Installing *WiDeRedist*
 
-*   [Installing *WiDeRedist* server](Installing-wideredist-server)
-*   [Installing *WiDeRedist* client](Installing-wideredist-client)
+*   [Server side](Installing-wideredist-server)
+*   [Client side](Installing-wideredist-client)
 
+### Updating *WiDeRedist*
 
 ## Required update for old versions
 
