@@ -10,7 +10,6 @@
 
 Before installing the *WiDeRedist* client, the corresponding [server](Installing-wideredist-server) must be installed and running.
 
-
 There are two software requirements which should usually are pre-installed on current ***Windows*** operating systems:
 
 *   *Windows Defender*
