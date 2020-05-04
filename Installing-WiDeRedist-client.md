@@ -2,7 +2,7 @@
 
 **Table of contents**
 *   [Requirements](#requirements)
-*   [Client installation](#client-side)
+*   [Client installation](#client-installation)
 
 ----
 
