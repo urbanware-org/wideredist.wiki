@@ -3,7 +3,6 @@
 **Table of contents**
 *   [Requirements](#requirements)
 *   [Server side](#server-side)
-*   [Client side](#client-side)
 
 ----
 
