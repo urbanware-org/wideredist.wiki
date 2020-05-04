@@ -1,4 +1,4 @@
-# Installing *WiDeRedist*
+# Installing the *WiDeRedist* server
 
 **Table of contents**
 *   [Requirements](#requirements)
