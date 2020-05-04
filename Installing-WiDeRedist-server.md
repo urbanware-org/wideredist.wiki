@@ -8,13 +8,12 @@
 
 ## Requirements
 
-The project does not have many requirements.
+The project does not have many requirements on ***Linux*** and ***BSD***:
 
-*   ***Linux*** or ***BSD***:
-    *   Some web server such as *Apache* or *nginx* (latter has been used in development).
-    *   The `rsync` package (maybe already pre-installed, depending on the distribution).
-    *   The `wget` package (same here).
-    *   The *Bash* shell (default in most distributions).
+*   Some web server such as *Apache* or *nginx* (latter has been used in development).
+*   The `rsync` package (maybe already pre-installed, depending on the distribution).
+*   The `wget` package (same here).
+*   The *Bash* shell (default in most distributions).
 
 [Top](#)
 
