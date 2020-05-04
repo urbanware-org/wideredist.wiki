@@ -19,8 +19,6 @@ The project does not have many requirements on ***Linux*** and ***BSD***:
 
 ## Server installation
 
-First, the steps which are required on a *Linux* or *BSD* machine.
-
 ### Web server
 
 As already mentioned above, you need a web server to provide the downloaded definitions.
