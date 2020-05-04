@@ -1,4 +1,4 @@
-# Installing the *WiDeRedist* client
+# Installing *WiDeRedist* client
 
 **Table of contents**
 *   [Requirements](#requirements)
@@ -7,6 +7,9 @@
 ----
 
 ## Requirements
+
+Before [Client installation](Installing-wideredist-server)
+
 
 There are two requirements which should both be already pre-installed on current ***Windows*** operating systems:
 
