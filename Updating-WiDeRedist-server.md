@@ -2,8 +2,8 @@
 
 **Table of contents**
 *   [Check for updates](#check-for-updates)
-*   [Update *WiDeRedist* manually](#update-wideredist-manually)
-*   [Update *WiDeRedist* automatically](#update-wideredist-automatically)
+*   [Update server manually](#update-server-manually)
+*   [Update server automatically](#update-server-automatically)
 
 ----
 
@@ -15,7 +15,7 @@ The new version number will be written into the file `version.dat` on the web se
 
 [Top](#)
 
-## Update *WiDeRedist* manually
+## Update server manually
 
 First of all, backup of your config file
 
@@ -57,7 +57,7 @@ In case the command does not return anything the default config file and yours a
 
 [Top](#)
 
-## Update *WiDeRedist* automatically
+## Update server automatically
 
 The *WiDeRedist* tool can also be updated automatically. Even though it worked so far in the past, the feature is still experimental and thus used at own risk. Notice that this will only affect the script file, so your config file will be kept untainted.
 
