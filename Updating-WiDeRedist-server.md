@@ -19,7 +19,7 @@ The new version number will be written into the file `version.dat` on the web se
 
 First of all, create a backup of your config or rename it.
 
-```
+```bash
 cd /opt/wideredist
 mv wideredist.conf wideredist.conf.backup
 ```
@@ -32,7 +32,7 @@ Copy the files from the newer version
 
 into the directory `/opt/wideredist`. After that you have restore your previously backed up config.
 
-```
+```bash
 mv wideredist.conf.backup wideredist.conf
 ```
 
@@ -48,7 +48,7 @@ The *WiDeRedist* tool can be updated automatically. Even though it worked so far
 
 Simply edit the `wideredist.conf` config file and set the value of `wideredist_update` from `0` to `1`.
 
-```
+```bash
 wideredist_update=1
 ```
 
