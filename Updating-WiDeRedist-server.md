@@ -51,7 +51,7 @@ It returns the differences of the two files. The output looks something like thi
 > proxy_address="192.168.2.100:8080"
 ```
 
-All lines starting with `<` refer to the default config file, the others starting with `>` to yours. So, the output above shows that the default size verification has been changed from `100` to `40` in your config and that you have set a proxy server address.
+All lines starting with `<` refer to the default config file, the others starting with `>` to yours. So, the output above shows that the default size verification value has been changed from `100` to `40` in your config and that you have set a proxy server address.
 
 In case the command does not return anything the default config file and yours are identical.
 
@@ -94,7 +94,7 @@ It returns the differences of the two files. The output looks something like thi
 > proxy_address="192.168.2.100:8080"
 ```
 
-All lines starting with `<` refer to the new config file, the others starting with `>` to yours. So, the output above shows that the new default size verification has been set `200` which is set to `100` in your config and that you have set a proxy server address.
+All lines starting with `<` refer to the new config file, the others starting with `>` to yours. So, the output above shows that the new default size verification value has been set `200` which is set to `100` in your config and that you have set a proxy server address.
 
 In case the command does not return anything the default config file and yours are identical.
 
