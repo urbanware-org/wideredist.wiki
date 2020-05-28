@@ -2,6 +2,7 @@
 
 **Table of contents**
 *   [Check for updates](#check-for-updates)
+*   [Update *WiDeRedist* manually](#update-wideredist-manually)
 *   [Update *WiDeRedist* automatically](#update-wideredist-automatically)
 
 ----
