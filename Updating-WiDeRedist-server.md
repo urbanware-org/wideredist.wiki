@@ -59,7 +59,7 @@ In case the command does not return anything the default config file and yours a
 
 ## Update *WiDeRedist* automatically
 
-The *WiDeRedist* tool can also be updated automatically. Even though it worked so far in the past, the feature is still experimental and thus used at own risk. Notice that this will only affect the script file, so your config file will be kept untainted. The new config file will be stored as `wideredist.conf.new`.
+The *WiDeRedist* tool can also be updated automatically. Even though it worked so far in the past, the feature is still experimental and thus used at own risk. Notice that this will only affect the script file, so your config file will be kept untainted.
 
 ### Enable automatic updates
 
