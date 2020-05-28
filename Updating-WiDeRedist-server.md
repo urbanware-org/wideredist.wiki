@@ -1,3 +1,11 @@
+# Updating *WiDeRedist* server
+
+**Table of contents**
+*   [Check for updates](#check-for-updates)
+*   [Update *WiDeRedist* automatically](#update-wideredist-automatically)
+
+----
+
 ## Check for updates
 
 When running *WiDeRedist*, it automatically checks for an update before the script finishes. In case there is one available, it will show a notice. So, it is recommended to run either the server or client side script manually once in a while.
