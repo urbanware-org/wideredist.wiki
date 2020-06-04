@@ -77,7 +77,7 @@ Create the target directory and copy the relevant files there:
 
 ```bash
 mkdir /opt/wideredist
-cp wideredist-1.2.10/server/* /opt/wideredist/
+cp -f wideredist-1.2.10/server/* /opt/wideredist/
 ```
 
 You can delete the downloaded file and its extracted contents again if you want:
@@ -85,6 +85,7 @@ You can delete the downloaded file and its extracted contents again if you want:
 ```bash
 rm -fR wideredist-1.2.10*
 ````
+
 Switch to the target directory and list its content
 
 ```bash
