@@ -30,7 +30,7 @@ Create two directories on your system (for example)
 
 and copy the files `DefenderUpdate.ps1` as well as `Update.ini` into `C:\Tools\WiDeRedist`.
 
-Edit the file `Update.ini` and adjust the network settings (web server IP address and port).
+Edit the file `Update.ini` and adjust the network settings (web server IP address and port) for your environment.
 
 Then, run the *PowerShell* with **administrative privileges**. Inside that shell, execute the script as follows:
 
