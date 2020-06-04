@@ -59,13 +59,52 @@ rm -f /var/www/html/defender/test
 
 ### *WiDeRedist* script and config
 
-As **root**, create the directory `/opt/wideredist` and copy the `wideredist.sh` script as well as the config files `wideredist.conf` and `wideredist.conf.default` there.
+Login to your server as **root** and perform the following steps.
 
-The script should already be executable. If not (for whatever reason), run the following command to set the executable flag:
+Download the latest *WiDeRedist* version (in this example it is version **1.2.10**):
+
+```bash
+wget https://github.com/urbanware-org/wideredist/archive/1.2.10.tar.gz
+```
+
+Extract the downloaded archive file:
+
+```bash
+tar xfv wideredist-1.2.10.tar.gz
+```
+
+Create the target directory and copy the relevant files there:
+
+```bash
+mkdir /opt/wideredist
+cp wideredist-1.2.10/server/* /opt/wideredist/
+```
+
+You can delete the downloaded file and its extracted contents again if you want:
+
+```bash
+rm -fR wideredist-1.2.10*
+````
+
+The `wideredist.sh` script should already be executable. If not (for whatever reason), run the following command to set the executable flag:
 
 ```bash
 chmod +x /opt/wideredist/wideredist.sh
 ```
+
+Switch to the target directory and list its content
+
+```bash
+cd /opt/wideredist
+ls -l
+```
+
+There should be three files:
+
+*   ```wideredist.sh``` (the server side script file)
+*   ```wideredist.conf``` (the corresponding config file)
+*   ```wideredist.conf.default``` (a sample config file containing the default values)
+
 
 Inside the `wideredist.conf` file you can also set the directory where the definition files should be downloaded to and proxy settings (if required). Notice that if you change the definition path inside the config file, you also have to apply that change to your web server config.
 
