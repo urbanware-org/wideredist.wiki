@@ -19,6 +19,8 @@ The project does not have many requirements on ***Linux*** and ***BSD***:
 
 ## Server installation
 
+Notice that you need **root** privileges for the installation and configuration.
+
 ### Web server
 
 As already mentioned above, you need a web server to provide the downloaded definitions.
@@ -58,8 +60,6 @@ rm -f /var/www/html/defender/test
 ```
 
 ### *WiDeRedist* script and config
-
-Login to your server as **root** and perform the following steps.
 
 Download the latest *WiDeRedist* version (in this example it is version **1.2.10**):
 
