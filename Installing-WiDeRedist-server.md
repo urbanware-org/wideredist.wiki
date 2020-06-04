@@ -85,13 +85,6 @@ You can delete the downloaded file and its extracted contents again if you want:
 ```bash
 rm -fR wideredist-1.2.10*
 ````
-
-The `wideredist.sh` script should already be executable. If not (for whatever reason), run the following command to set the executable flag:
-
-```bash
-chmod +x /opt/wideredist/wideredist.sh
-```
-
 Switch to the target directory and list its content
 
 ```bash
@@ -105,13 +98,20 @@ There should be three files:
 *   ```wideredist.conf``` (the corresponding config file)
 *   ```wideredist.conf.default``` (a sample config file containing the default values)
 
-
-Inside the `wideredist.conf` file you can also set the directory where the definition files should be downloaded to and proxy settings (if required). Notice that if you change the definition path inside the config file, you also have to apply that change to your web server config.
-
-Manually run the script as follows to see if it works as expected:
+The script file should already be executable. If not (for whatever reason), run the following command to set the executable flag:
 
 ```bash
-/opt/wideredist/wideredist.sh
+chmod +x wideredist.sh
+```
+
+Inside the `wideredist.conf` file you can set the directory where the definition files should be downloaded to and proxy settings (if required). You can simply edit the file with the editor of your choice (e.g. ```nano``` or ```vim```) and set the settings so they satisfy your needs. Maybe you don't have to change anything, but that depends on your environment.
+
+Notice that if you change the definition path inside the config file, you also have to apply that change to your web server config.
+
+When done with the config, manually run the script as follows to see if it works as expected:
+
+```bash
+./wideredist.sh
 ```
 
 In case the download fails, check if the settings inside `wideredist.conf` are correct and that the system is able to access the internet.
