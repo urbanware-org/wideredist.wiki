@@ -49,7 +49,7 @@ It returns the differences of the two files. The output looks something like thi
 
 All lines starting with `<` refer to the default config file, the others starting with `>` to yours. So, the output above shows that the default size verification value has been changed from `100` to `40` in your config and that you have set a proxy server address. In case the command does not return anything the default config file and yours are identical.
 
-If necessary, edit your config file and adjust the settings so they satisfy your needs. Maybe you don't have to change anything, but that depends on your environment.
+If necessary, edit your config file and adjust the settings so they satisfy your needs. Maybe you do not have to change anything, but that depends on your environment.
 
 When done with the config, manually run the script as follows to see if it works as expected:
 
