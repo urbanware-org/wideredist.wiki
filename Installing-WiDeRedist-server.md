@@ -105,7 +105,7 @@ The script file should already be executable. If not (for whatever reason), run 
 chmod +x wideredist.sh
 ```
 
-Inside the `wideredist.conf` file you can set the directory where the definition files should be downloaded to and proxy settings (if required). You can simply edit the file with the editor of your choice (e.g. ```nano``` or ```vim```) and set the settings so they satisfy your needs. Maybe you don't have to change anything, but that depends on your environment.
+Inside the `wideredist.conf` file you can set the directory where the definition files should be downloaded to and proxy settings (if required). You can simply edit the file with the editor of your choice (e.g. ```nano``` or ```vim```) and adjust the settings so they satisfy your needs. Maybe you don't have to change anything, but that depends on your environment.
 
 Notice that if you change the definition path inside the config file, you also have to apply that change to your web server config.
 
