@@ -1,10 +1,31 @@
 # Updating *WiDeRedist* client
 
 **Table of contents**
-*   [Update client manually](#update-client-manually)
+*   [Check for updates](#check-for-updates)
+*   [Update the client manually](#update-the-client-manually)
 
 ----
 
-## Update client manually
+## Check for updates
+
+The *WiDeRedist* server automatically checks for an update every time it is downloading definitions.
+
+In case there is one, the new version number will be written into the file `version.dat` on the web server, that is being read by the client side script which shows a notice if a newer version is available.
+
+So, no matter which of the scripts you start manually (recommended once in a while), you can see if there is an update available. Otherwise there is no update related output at all.
+
+[Top](#)
+
+## Update the client manually
+
+First of all, backup of your `Update.ini` config file.
+
+Then, download the latest version, extract the archive and copy the relevant files into the target directory as described in the [installation instructions](https://github.com/urbanware-org/wideredist/wiki/Installing-WiDeRedist-client#client-installation).
+
+Rename the config file of the latest version from `Update.ini` to e.g. `LatestUpdate.ini`. Now, copy your backed up config file into the directory.
+
+Compare the contents of both config files (e.g. to see if there are new options) and if necessary, adjust the settings in your config file so they satisfy your needs. Maybe you do not have to change anything, but that depends on your environment.
+
+After that, you can delete the `LatestUpdate.ini` file if you want. When done with the config, manually run the script to see if it works as expected.
 
 [Top](#)
