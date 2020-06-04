@@ -8,7 +8,7 @@
 
 ## Requirements
 
-Before installing the *WiDeRedist* client, the corresponding [server](Installing-wideredist-server) must be installed and running.
+Before installing the *WiDeRedist* client, the corresponding [server](Installing-wideredist-server) must be installed and running. After the server side download has been completed successfully, you can proceed installing the client as described below.
 
 There are two software requirements which should already be pre-installed on current ***Windows*** operating systems:
 
@@ -23,12 +23,24 @@ There are two software requirements which should already be pre-installed on cur
 
 The *PowerShell* script has been developed on *Windows Server 2016* and successfully tested on that operating system as well as *Windows 10* so far.
 
-Create two directories on your system (for example)
+Create two directories on your system (for example):
 
 *   `C:\Defender` (where the *Windows Defender* definitions will be stored in)
 *   `C:\Tools\WiDeRedist` (the directory that contains the script files)
 
-and copy the files `DefenderUpdate.ps1` as well as `Update.ini` into `C:\Tools\WiDeRedist`.
+Download the latest *WiDeRedist* version (in this example version **1.2.10**) from *GitHub* using this link:
+
+```
+https://github.com/urbanware-org/wideredist/archive/1.2.10.zip
+``` 
+
+Extract the archive and copy the contents from the `client` directory
+
+*   `DefenderUpdate.ps1`
+*   `Update.ini`
+*   `WiDeRedist.ico`
+
+to `C:\Tools\WiDeRedist`.
 
 Edit the file `Update.ini` and adjust the network settings (web server IP address and port) for your environment.
 
