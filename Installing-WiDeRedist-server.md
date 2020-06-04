@@ -61,7 +61,7 @@ rm -f /var/www/html/defender/test
 
 ### *WiDeRedist* script and config
 
-Download the latest *WiDeRedist* version (in this example it is version **1.2.10**):
+Download the latest *WiDeRedist* version (in this example version **1.2.10**):
 
 ```bash
 wget https://github.com/urbanware-org/wideredist/archive/1.2.10.tar.gz
