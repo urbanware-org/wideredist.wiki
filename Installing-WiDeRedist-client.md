@@ -38,7 +38,7 @@ Extract the archive and copy the contents from the `client` directory
 
 *   `DefenderUpdate.ps1` (the client side script file)
 *   `Update.ini` (the corresponding config file)
-*   `WiDeRedist.ico` (an icon of the *WiDeRedist* logo in case you want to create a shortcut to run the script)
+*   `WiDeRedist.ico` (a *WiDeRedist* icon in case you want to create a shortcut for the script)
 
 to `C:\Tools\WiDeRedist`.
 
