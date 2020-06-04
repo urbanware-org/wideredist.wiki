@@ -36,9 +36,9 @@ https://github.com/urbanware-org/wideredist/archive/1.2.10.zip
 
 Extract the archive and copy the contents from the `client` directory
 
-*   `DefenderUpdate.ps1`
-*   `Update.ini`
-*   `WiDeRedist.ico`
+*   `DefenderUpdate.ps1` (the client side script file)
+*   `Update.ini` (the corresponding config file)
+*   `WiDeRedist.ico` (an icon of the *WiDeRedist* logo in case you want to create a shortcut to run the script)
 
 to `C:\Tools\WiDeRedist`.
 
