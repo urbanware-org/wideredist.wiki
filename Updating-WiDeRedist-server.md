@@ -17,29 +17,25 @@ The new version number will be written into the file `version.dat` on the web se
 
 ## Update server manually
 
-First of all, backup of your config file
+First of all, backup of your config file:
 
 ```bash
 cd /opt/wideredist
 mv wideredist.conf wideredist.conf.backup
 ```
 
-and copy the files from the newer version
+Then, download the latest version, extract the archive and copy the relevant files into the target directory as described in the [installation instructions](https://github.com/urbanware-org/wideredist/wiki/Installing-WiDeRedist-server#wideredist-script-and-config).
 
-*   `wideredist.sh`
-*   `wideredist.conf`
-*   `wideredist.conf.default`
-
-into the directory `/opt/wideredist`. After that you have restore your previously backed up config.
+After that you have restore your previously backed up config.
 
 ```bash
 mv -f wideredist.conf.backup wideredist.conf
 ```
 
-You may compare the default config file with yours (e.g. to see if there are new options) which can be done using the following command:
+You may compare the default config file from the latest version with yours (e.g. to see if there are new options) which can be done using the following command:
 
 ```bash
-diff wideredist.conf.default wideredist.conf | grep "="
+diff wideredist.conf.default wideredist.conf | grep '='
 ```
 
 It returns the differences of the two files. The output looks something like this:
@@ -51,9 +47,15 @@ It returns the differences of the two files. The output looks something like thi
 > proxy_address="192.168.2.100:8080"
 ```
 
-All lines starting with `<` refer to the default config file, the others starting with `>` to yours. So, the output above shows that the default size verification value has been changed from `100` to `40` in your config and that you have set a proxy server address.
+All lines starting with `<` refer to the default config file, the others starting with `>` to yours. So, the output above shows that the default size verification value has been changed from `100` to `40` in your config and that you have set a proxy server address. In case the command does not return anything the default config file and yours are identical.
 
-In case the command does not return anything the default config file and yours are identical.
+If necessary, edit your config file and adjust the settings so they satisfy your needs. Maybe you don't have to change anything, but that depends on your environment.
+
+When done with the config, manually run the script as follows to see if it works as expected:
+
+```bash
+./wideredist.sh
+```
 
 [Top](#)
 
@@ -82,7 +84,7 @@ As mentioned above, the automatic update only affects the script file and your c
 You may compare the new config file with yours (e.g. to see if there are new options) which can be done using the following command:
 
 ```bash
-diff wideredist.conf.new wideredist.conf | grep "="
+diff wideredist.conf.new wideredist.conf | grep '='
 ```
 
 It returns the differences of the two files. The output looks something like this:
@@ -94,8 +96,14 @@ It returns the differences of the two files. The output looks something like thi
 > proxy_address="192.168.2.100:8080"
 ```
 
-All lines starting with `<` refer to the new config file, the others starting with `>` to yours. So, the output above shows that the new default size verification value has been set `200` which is set to `100` in your config and that you have set a proxy server address.
+All lines starting with `<` refer to the default config file, the others starting with `>` to yours. So, the output above shows that the default size verification value has been changed from `100` to `40` in your config and that you have set a proxy server address. In case the command does not return anything the default config file and yours are identical.
 
-In case the command does not return anything the default config file and yours are identical.
+If necessary, edit your config file and adjust the settings so they satisfy your needs. Maybe you don't have to change anything, but that depends on your environment.
+
+When done with the config, manually run the script as follows to see if it works as expected:
+
+```bash
+./wideredist.sh
+```
 
 [Top](#)
