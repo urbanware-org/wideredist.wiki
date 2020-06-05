@@ -39,7 +39,7 @@ server {
 }
 ```
 
-When finished, create the corresponding directory
+When finished, restart the web server and create the corresponding directory
 
 ```bash
 mkdir -p /var/www/html/defender
