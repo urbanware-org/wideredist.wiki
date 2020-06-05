@@ -3,7 +3,7 @@
 **Table of contents**
 *   [Requirements](#requirements)
 *   [Web server](#web-server)
-*   [*WiDeRedist* script and config](#wideredist-script-and-config)
+*   [Server side script and config](#server-side-script-and-config)
 *   [Cronjob](#cronjob)
 
 ----
@@ -61,12 +61,12 @@ rm -f /var/www/html/defender/test
 
 [Top](#)
 
-## *WiDeRedist* script and config
+## Server side script and config
 
 Download the latest *WiDeRedist* version (in this example version **1.2.10**):
 
 ```bash
-wget https://github.com/urbanware-org/wideredist/archive/1.2.10.tar.gz
+wget --content-disposition https://github.com/urbanware-org/wideredist/archive/1.2.10.tar.gz
 ```
 
 Extract the downloaded archive file:
