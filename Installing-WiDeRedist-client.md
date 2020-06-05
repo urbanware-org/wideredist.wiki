@@ -2,7 +2,8 @@
 
 **Table of contents**
 *   [Requirements](#requirements)
-*   [Client installation](#client-installation)
+*   [Client side script and config](#client-side-script-and-config)
+*   [Scheduled update task](#scheduled-update-task)
 
 ----
 
@@ -17,9 +18,7 @@ There are two software requirements which should already be pre-installed on cur
 
 [Top](#)
 
-## Client installation
-
-### *DefenderUpdate* script
+## Client side script and config
 
 The *PowerShell* script has been developed on *Windows Server 2016* and successfully tested on that operating system as well as *Windows 10* so far.
 
@@ -52,7 +51,9 @@ powershell -ExecutionPolicy Bypass -Command C:\Tools\WiDeRedist\DefenderUpdate.p
 
 In case the download fails, check the configuration of the web server as well as the network settings inside `Update.ini`.
 
-### Scheduled update task
+[Top](#)
+
+## Scheduled update task
 
 In order to automatically update the *Windows Defender* definitions, you may use the *Windows* task scheduler to setup the update cycles. Notice that the task must be executed with an account that has **administrative privileges** as well as the preference **Run whether user is logged on or not** enabled.
 
