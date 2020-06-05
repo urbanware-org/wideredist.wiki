@@ -3,7 +3,8 @@
 **Table of contents**
 *   [Requirements](#requirements)
 *   [Web server](#web-server)
-*   [Web server](#web-server)
+*   [*WiDeRedist* script and config](#wideredist-script-and-config)
+*   [Cronjob](#cronjob)
 
 ----
 
@@ -118,7 +119,7 @@ When done with the config, manually run the script as follows to see if it works
 
 In case the download fails, check if the settings inside `wideredist.conf` are correct and that the system is able to access the internet.
 
-### Cronjob
+## Cronjob
 
 Finally, you may add a cronjob to `/etc/crontab` to automatically download the latest definitions, e.g. each hour:
 
