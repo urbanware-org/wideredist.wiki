@@ -61,7 +61,7 @@ rm -f /var/www/html/defender/test
 
 [Top](#)
 
-### *WiDeRedist* script and config
+## *WiDeRedist* script and config
 
 Download the latest *WiDeRedist* version (in this example version **1.2.10**):
 
@@ -118,6 +118,8 @@ When done with the config, manually run the script as follows to see if it works
 ```
 
 In case the download fails, check if the settings inside `wideredist.conf` are correct and that the system is able to access the internet.
+
+[Top](#)
 
 ## Cronjob
 
