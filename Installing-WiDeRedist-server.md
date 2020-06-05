@@ -2,7 +2,8 @@
 
 **Table of contents**
 *   [Requirements](#requirements)
-*   [Server installation](#server-installation)
+*   [Web server](#web-server)
+*   [Web server](#web-server)
 
 ----
 
@@ -15,13 +16,11 @@ The project does not have many requirements on ***Linux*** and ***BSD***:
 *   The `wget` package (same here).
 *   The *Bash* shell (default in most *Linux* distributions).
 
-[Top](#)
-
-## Server installation
-
 Notice that you need **root** privileges for the installation and configuration.
 
-### Web server
+[Top](#)
+
+## Web server
 
 As already mentioned above, you need a web server to provide the downloaded definitions.
 
@@ -58,6 +57,8 @@ After that, you can remove the temporary file again:
 ```bash
 rm -f /var/www/html/defender/test
 ```
+
+[Top](#)
 
 ### *WiDeRedist* script and config
 
