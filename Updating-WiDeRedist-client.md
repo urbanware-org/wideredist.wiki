@@ -15,6 +15,8 @@ In case there is one, the new version number will be written into the file `vers
 
 So, no matter which of the scripts you start manually (recommended once in a while), you can see if there is an update available. Otherwise there is no update related output at all.
 
+:warning: Always backup the client side script and the corresponding config file before performing an update!
+
 [Top](#)
 
 ## Update the client manually using the archive from *GitHub*
@@ -32,5 +34,14 @@ After that, you can delete the `LatestUpdate.ini` file if you want. When done wi
 [Top](#)
 
 ## Update the client manually using the *WiDeRedist* server
+
+Use your browser and navigate to your *WiDeRedist* server. In the resulting index page you can find the directory `client`.
+
+Inside that directory there are two files:
+
+*   `DefenderUpdate.ps1` (the latest version of the client side script)
+*   `UpdateDefault.ini` (a sample config file containing the default values)
+
+
 
 [Top](#)
