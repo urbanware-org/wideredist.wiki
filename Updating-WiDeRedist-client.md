@@ -15,7 +15,7 @@ In case there is one, the new version number will be written into the file `vers
 
 So, no matter which of the scripts you start manually (recommended once in a while), you can see if there is an update available. Otherwise there is no update related output at all.
 
-Always backup the client side script and the corresponding config file before performing an update.
+:warning: Always backup the client side script and the config file before performing an update!
 
 [Top](#)
 
