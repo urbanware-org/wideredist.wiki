@@ -2,8 +2,8 @@
 
 **Table of contents**
 *   [Check for updates](#check-for-updates)
-*   [Update the client manually using the archive from *GitHub*]
-*   [Update the client manually using the *WiDeRedist* server]
+*   [Update the client manually using the archive from *GitHub*](#update-the-client-manually-using-the-archive-from-github)
+*   [Update the client manually using the *WiDeRedist* server](#update-the-client-manually-using-the-wideredist-server)
 
 ----
 
