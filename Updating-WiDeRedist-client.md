@@ -44,6 +44,6 @@ Inside that directory there are two files that need to be downloaded:
 
 Simply replace the local client side script with the downloaded one.
 
-Compare the contents of the local config file `Update.ini` with the downloaded `UpdateDefault.ini` (e.g. to see if there are new options) and if necessary, adjust the settings in your config file so they satisfy your needs. Maybe you do not have to change anything, but that depends on your environment.
+Copy (or move) the downloaded config file into your local *WiDeRedist* directory. Compare the contents of the local config file `Update.ini` with the downloaded one (e.g. to see if there are new options) and if necessary, adjust the settings in your config file so they satisfy your needs. Maybe you do not have to change anything, but that depends on your environment.
 
 [Top](#)
