@@ -11,11 +11,11 @@
 
 The *WiDeRedist* server automatically checks for an update every time it is downloading definitions.
 
-In case there is one, the new version number will be written into the file `version.dat` on the web server, that is being read by the client side script which shows a notice if a newer version is available.
+In case there is one, the new version number will be written into the file `version.dat` on the web server, that is being read by the client-side script which shows a notice if a newer version is available.
 
 So, no matter which of the scripts you start manually (recommended once in a while), you can see if there is an update available. Otherwise there is no update related output at all.
 
-:warning: Always backup the client side script and the config file before performing an update!
+:warning: Always backup the client-side script and the config file before performing an update!
 
 [Top](#)
 
@@ -39,10 +39,10 @@ Use your browser and navigate to your *WiDeRedist* server. In the resulting inde
 
 Inside that directory there are two files that need to be downloaded:
 
-*   `DefenderUpdate.ps1` (the latest version of the client side script)
+*   `DefenderUpdate.ps1` (the latest version of the client-side script)
 *   `UpdateDefault.ini` (a sample config file containing the default values)
 
-Simply replace the local client side script with the downloaded one.
+Simply replace the local client-side script with the downloaded one.
 
 Copy (or move) the downloaded config file into your local *WiDeRedist* directory. Compare the contents of the local config file `Update.ini` with the downloaded one (e.g. to see if there are new options) and if necessary, adjust the settings in your config file so they satisfy your needs. Maybe you do not have to change anything, but that depends on your environment.
 
