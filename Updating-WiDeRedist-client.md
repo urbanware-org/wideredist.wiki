@@ -2,7 +2,8 @@
 
 **Table of contents**
 *   [Check for updates](#check-for-updates)
-*   [Update the client manually](#update-the-client-manually)
+*   [Update the client manually using the archive from *GitHub*]
+*   [Update the client manually using the *WiDeRedist* server]
 
 ----
 
@@ -16,7 +17,7 @@ So, no matter which of the scripts you start manually (recommended once in a whi
 
 [Top](#)
 
-## Update the client manually
+## Update the client manually using the archive from *GitHub*
 
 First of all, backup of your `Update.ini` config file.
 
@@ -27,5 +28,9 @@ Rename the config file of the latest version from `Update.ini` to e.g. `LatestUp
 Compare the contents of both config files (e.g. to see if there are new options) and if necessary, adjust the settings in your config file so they satisfy your needs. Maybe you do not have to change anything, but that depends on your environment.
 
 After that, you can delete the `LatestUpdate.ini` file if you want. When done with the config, manually run the script to see if it works as expected.
+
+[Top](#)
+
+## Update the client manually using the *WiDeRedist* server
 
 [Top](#)
