@@ -2,7 +2,7 @@
 
 **Table of contents**
 *   [Requirements](#requirements)
-*   [Client side script and config](#client-side-script-and-config)
+*   [Client-side script and config](#client-side-script-and-config)
 *   [Scheduled update task](#scheduled-update-task)
 
 ----
@@ -18,7 +18,7 @@ There are two software requirements which should already be pre-installed on cur
 
 [Top](#)
 
-## Client side script and config
+## Client-side script and config
 
 The *PowerShell* script has been developed on *Windows Server 2016* and successfully tested on that operating system as well as *Windows 10* so far.
 
@@ -35,7 +35,7 @@ https://github.com/urbanware-org/wideredist/archive/1.2.10.zip
 
 Extract the archive and copy the contents from the `client` directory
 
-*   `DefenderUpdate.ps1` (the client side script file)
+*   `DefenderUpdate.ps1` (the client-side script file)
 *   `Update.ini` (the corresponding config file)
 *   `WiDeRedist.ico` (a *WiDeRedist* icon in case you want to create a shortcut for the script)
 
