@@ -37,11 +37,13 @@ After that, you can delete the `LatestUpdate.ini` file if you want. When done wi
 
 Use your browser and navigate to your *WiDeRedist* server. In the resulting index page you can find the directory `client`.
 
-Inside that directory there are two files:
+Inside that directory there are two files that need to be downloaded:
 
 *   `DefenderUpdate.ps1` (the latest version of the client side script)
 *   `UpdateDefault.ini` (a sample config file containing the default values)
 
+Simply replace the local client side script with the downloaded one.
 
+Compare the contents of the local config file `Update.ini` with the downloaded `UpdateDefault.ini` (e.g. to see if there are new options) and if necessary, adjust the settings in your config file so they satisfy your needs. Maybe you do not have to change anything, but that depends on your environment.
 
 [Top](#)
