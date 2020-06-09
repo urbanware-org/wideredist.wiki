@@ -9,9 +9,9 @@
 
 ## Check for updates
 
-When running *WiDeRedist*, it automatically checks for an update before the script finishes. In case there is one available, it will show a notice. So, it is recommended to run either the server or client side script manually once in a while.
+When running *WiDeRedist*, it automatically checks for an update before the script finishes. In case there is one available, it will show a notice. So, it is recommended to run either the server or client-side script manually once in a while.
 
-The new version number will be written into the file `version.dat` on the web server, which is being read by the client side script which also shows a notice if a newer version is available. So, no matter which of the scripts you start manually, you can see if there is an update. Otherwise there is no update related output at all.
+The new version number will be written into the file `version.dat` on the web server, which is being read by the client-side script which also shows a notice if a newer version is available. So, no matter which of the scripts you start manually, you can see if there is an update. Otherwise there is no update related output at all.
 
 [Top](#)
 
@@ -73,7 +73,7 @@ wideredist_update=1
 
 You should run the script manually and check its output. In case an update is available, *WiDeRedist* downloads it and shows a notice that it will be automatically updated on the next run.
 
-In case an update has been installed, you can see the directory `client` on you web server, which contains the latest version of the client side script.
+In case an update has been installed, you can see the directory `client` on you web server, which contains the latest version of the client-side script.
 
 [Top](#)
 
