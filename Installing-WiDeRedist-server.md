@@ -3,7 +3,7 @@
 **Table of contents**
 *   [Requirements](#requirements)
 *   [Web server](#web-server)
-*   [Server side script and config](#server-side-script-and-config)
+*   [Server-side script and config](#server-side-script-and-config)
 *   [Cronjob](#cronjob)
 
 ----
@@ -61,7 +61,7 @@ rm -f /var/www/html/defender/test
 
 [Top](#)
 
-## Server side script and config
+## Server-side script and config
 
 First, download the latest *WiDeRedist* version (in this example version **1.2.10**):
 
@@ -97,7 +97,7 @@ ls -l
 
 There should be three files:
 
-*   ```wideredist.sh``` (the server side script file)
+*   ```wideredist.sh``` (the server-side script file)
 *   ```wideredist.conf``` (the corresponding config file)
 *   ```wideredist.conf.default``` (a sample config file containing the default values)
 
