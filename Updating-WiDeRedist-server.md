@@ -13,11 +13,15 @@ When running *WiDeRedist*, it automatically checks for an update before the scri
 
 The new version number will be written into the file `version.dat` on the web server, which is being read by the client-side script which also shows a notice if a newer version is available. So, no matter which of the scripts you start manually, you can see if there is an update. Otherwise there is no update related output at all.
 
+### Disable update check
+
 You can disable the update check (not recommended) by editing the `wideredist.conf` config file and setting the value of `wideredist_update_check` from `1` to `0`.
 
 ```bash
 wideredist_update_check=0
 ```
+
+When running the server-side script the next time, the `version.dat` file will be deleted so the client-side script will (or can) not return any update information either.
 
 [Top](#)
 
