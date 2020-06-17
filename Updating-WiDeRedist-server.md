@@ -74,7 +74,7 @@ The *WiDeRedist* tool can also be updated automatically. Even though it worked s
 First, edit the `wideredist.conf` config file and set the value of `wideredist_update_check` from `0` to `1` (latter is the default).
 
 ```bash
-wideredist_update_check=0
+wideredist_update_check=1
 ```
 
 Same with `wideredist_update` (is `0` by default).
