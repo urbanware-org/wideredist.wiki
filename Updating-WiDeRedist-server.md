@@ -77,7 +77,7 @@ First, edit the `wideredist.conf` config file and set the value of `wideredist_u
 wideredist_update_check=0
 ```
 
-Same with `wideredist_update`, which is `0` by default.
+Same with `wideredist_update` (is `0` by default).
 
 ```bash
 wideredist_update=1
