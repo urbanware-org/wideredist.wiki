@@ -71,13 +71,13 @@ The *WiDeRedist* tool can also be updated automatically. Even though it worked s
 
 ### Enable automatic updates
 
-First, edit the `wideredist.conf` config file and set the value of `wideredist_update_check` from `0` to `1` (latter is the default).
+First, edit the `wideredist.conf` config file and set the value of `wideredist_update_check` from `0` to `1`.
 
 ```bash
 wideredist_update_check=1
 ```
 
-Same with `wideredist_update` (is `0` by default).
+Same with `wideredist_update`.
 
 ```bash
 wideredist_update=1
