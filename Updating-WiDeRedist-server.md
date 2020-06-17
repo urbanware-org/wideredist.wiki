@@ -13,6 +13,12 @@ When running *WiDeRedist*, it automatically checks for an update before the scri
 
 The new version number will be written into the file `version.dat` on the web server, which is being read by the client-side script which also shows a notice if a newer version is available. So, no matter which of the scripts you start manually, you can see if there is an update. Otherwise there is no update related output at all.
 
+You can disable the update check, edit the `wideredist.conf` config file and set the value of `wideredist_update_check` from `1` to `0`.
+
+```bash
+wideredist_update_check=0
+```
+
 [Top](#)
 
 ## Update the server manually
@@ -65,13 +71,19 @@ The *WiDeRedist* tool can also be updated automatically. Even though it worked s
 
 ### Enable automatic updates
 
-Simply edit the `wideredist.conf` config file and set the value of `wideredist_update` from `0` to `1`.
+First, edit the `wideredist.conf` config file and set the value of `wideredist_update_check` from `0` to `1` (latter is the default).
+
+```bash
+wideredist_update_check=0
+```
+
+Same with `wideredist_update`, which is `0` by default.
 
 ```bash
 wideredist_update=1
 ```
 
-You should run the script manually and check its output. In case an update is available, *WiDeRedist* downloads it and shows a notice that it will be automatically updated on the next run.
+You then should run the script manually and check its output. In case an update is available, *WiDeRedist* downloads it and shows a notice that it will be automatically updated on the next run.
 
 In case an update has been installed, you can see the directory `client` on you web server, which contains the latest version of the client-side script.
 
