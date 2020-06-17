@@ -15,7 +15,7 @@ The new version number will be written into the file `version.dat` on the web se
 
 ### Disable update check
 
-You can disable the update check (not recommended) by editing the `wideredist.conf` config file and setting the value of `wideredist_update_check` from `1` to `0`.
+You can disable the update check, which is not recommended. To do this, edit the `wideredist.conf` config file and set the value of `wideredist_update_check` from `1` to `0`.
 
 ```bash
 wideredist_update_check=0
