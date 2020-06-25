@@ -34,6 +34,6 @@ Newer versions of *WiDeRedist* provide a corresponding user agent string which f
 
 Now there also is a file size verification of the downloaded files.
 
-However, it is recommended to run either the server or client-side script manually once in a while as it returns if a newer version is available.
+However, it is recommended to run either the server-side or client-side script manually once in a while. Since version 1.2.9 both of the scripts return if a newer version is available.
 
 [Top](#)
