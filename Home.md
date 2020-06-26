@@ -2,6 +2,7 @@
 
 **Table of contents**
 *   [Documentation](#documentation)
+*   [Return codes](#return-codes)
 *   [Required update for old versions](#Required-update-for-old-versions)
 
 ----
@@ -18,9 +19,11 @@
 *   [Server side](Updating-wideredist-server)
 *   [Client side](Updating-wideredist-client)
 
-### Return codes
+[Top](#)
 
-#### Server-side script
+## Return codes
+
+### Server-side script
 
 | Code   | Status             | Description                                                          |
 | -----: | :----------------: | -------------------------------------------------------------------- |
