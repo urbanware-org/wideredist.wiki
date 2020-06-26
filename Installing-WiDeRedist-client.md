@@ -27,10 +27,10 @@ Create two directories on your system (for example):
 *   `C:\Defender` (where the *Windows Defender* definitions will be stored in)
 *   `C:\Tools\WiDeRedist` (the directory that contains the script files)
 
-Download the latest *WiDeRedist* version (in this example version **1.2.10**) from *GitHub* using this link:
+Download the latest *WiDeRedist* version (in this example version **1.3.0**) from *GitHub* using this link:
 
 ```
-https://github.com/urbanware-org/wideredist/archive/1.2.10.zip
+https://github.com/urbanware-org/wideredist/archive/1.3.0.zip
 ``` 
 
 Extract the archive and copy the contents from the `client` directory
