@@ -34,7 +34,7 @@ cd /opt/wideredist
 mv wideredist.conf wideredist.conf.backup
 ```
 
-Then, download the latest version, extract the archive and copy the relevant files into the target directory as described in the [installation instructions](https://github.com/urbanware-org/wideredist/wiki/Installing-WiDeRedist-server#wideredist-script-and-config).
+Then, download the latest version, extract the archive and copy the relevant files into the target directory as described in the [installation instructions](https://github.com/urbanware-org/wideredist/wiki/Installing-WiDeRedist-server#server-side-script-and-config).
 
 After that you have restore your previously backed up config.
 
