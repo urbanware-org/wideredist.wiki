@@ -18,6 +18,23 @@
 *   [Server side](Updating-wideredist-server)
 *   [Client side](Updating-wideredist-client)
 
+### Return codes
+
+#### Server-side script
+
+| Code   | Description                                                               |
+| -----: | ------------------------------------------------------------------------- |
+| 0      | :heavy_check_mark: Process successfully completed                         |
+| 1      | :x: No configuration file found                                           |
+| 2      | :x: At least one Windows Defender definition download link is missing     |
+| 3      | :x: Failed to add the given route (most likely a permission issue)        |
+| 4      | :x: Definition path already exists, but is not a directory                |
+| 5      | :x: Access denied on '$object' (most likely a permission issue)           |
+| 6      | :x: Failed to create the definition path (most likely a permission issue) |
+
+
+[Top](#)
+
 ## Required update for old versions
 
 In order to be able to continue using *WiDeRedist*, at least version **1.2.0** must be installed as all versions below do not work anymore. Nevertheless, installing the <a href="https://github.com/urbanware-org/wideredist/releases/latest">latest version</a> is recommended.
