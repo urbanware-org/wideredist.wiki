@@ -23,7 +23,7 @@ So, no matter which of the scripts you start manually (recommended once in a whi
 
 First of all, backup of your `Update.ini` config file.
 
-Then, download the latest version, extract the archive and copy the relevant files into the target directory as described in the [installation instructions](https://github.com/urbanware-org/wideredist/wiki/Installing-WiDeRedist-client#client-installation).
+Then, download the latest version, extract the archive and copy the relevant files into the target directory as described in the [installation instructions](https://github.com/urbanware-org/wideredist/wiki/Installing-WiDeRedist-client#client-side-script-and-config).
 
 Rename the config file of the latest version from `Update.ini` to e.g. `LatestUpdate.ini`. Now, copy your backed up config file into the directory.
 
