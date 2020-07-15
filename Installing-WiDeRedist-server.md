@@ -13,9 +13,9 @@
 The project does not have many requirements on ***Linux*** and ***BSD***:
 
 *   Some web server such as *Apache* or *nginx* (latter has been used in development).
-*   The `rsync` package (maybe already pre-installed, depending on the distribution).
-*   The `wget` package (same here).
-*   The *Bash* shell (default in most *Linux* distributions).
+*   The `rsync` package (should already be pre-installed, depending on the distribution).
+*   The `wget` package (should already be pre-installed, also depending on the distribution).
+*   The *Bash* shell (default in most *Linux* distributions, but usually not on *BSD*).
 
 Notice that you need **root** privileges for the installation and configuration.
 
