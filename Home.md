@@ -23,6 +23,8 @@
 
 ## Return codes
 
+The scripts offer various return codes to check their status.
+
 ### Server-side script
 
 The server-side scripts offers the following return codes.
@@ -37,6 +39,15 @@ The server-side scripts offers the following return codes.
 | 5      | :x:                | Access denied on (...), most likely a permission issue               |
 | 6      | :x:                | Failed to create the definition path, most likely a permission issue |
 
+### Client-side script
+
+| Code   | Status             | Description                                                                                           |
+| -----: | :----------------: | ----------------------------------------------------------------------------------------------------- |
+| 0      | :heavy_check_mark: | Process successfully completed                                                                        |
+| 1      | :x:                | Process failed (update failed regardless of the download status)                                      |                                
+| 2      | :warning:          | Process successful even though some definitions could not be downloaded (outdated definitions)        |
+
+Notice that return code 
 
 [Top](#)
 
