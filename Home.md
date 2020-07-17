@@ -47,8 +47,6 @@ The server-side scripts offers the following return codes.
 | 1      | :x:                | Process failed (update failed regardless of the download status)                                      |                                
 | 2      | :warning:          | Process successful even though some definitions could not be downloaded (outdated definitions)        |
 
-Notice that return code 
-
 [Top](#)
 
 ## Required update for old versions
