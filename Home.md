@@ -27,8 +27,6 @@ The scripts offer various return codes to check their status.
 
 ### Server-side script
 
-The server-side scripts offers the following return codes.
-
 | Code   | Status             | Description                                                          |
 | -----: | :----------------: | -------------------------------------------------------------------- |
 | 0      | :heavy_check_mark: | Process successfully completed                                       |
