@@ -23,9 +23,11 @@
 
 ## Return codes
 
-The scripts offer various return codes to check their status.
+The scripts offer various codes to check their status.
 
 ### Server-side script
+
+There are several return values of the server-side script.
 
 | Code   | Status             | Description                                                          |
 | -----: | :----------------: | -------------------------------------------------------------------- |
@@ -39,7 +41,9 @@ The scripts offer various return codes to check their status.
 
 ### Client-side script
 
-#### Return values of the script
+#### Return values
+
+There are only a few return values of the client-side script.
 
 | Code   | Status             | Description                                                                                           |
 | -----: | :----------------: | ----------------------------------------------------------------------------------------------------- |
