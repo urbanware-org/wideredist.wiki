@@ -23,7 +23,7 @@
 
 ## Return codes
 
-The scripts offer various codes to check their status.
+The scripts offer various ways to check their status.
 
 ### Server-side script
 
