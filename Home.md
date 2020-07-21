@@ -39,12 +39,16 @@ The scripts offer various return codes to check their status.
 
 ### Client-side script
 
+#### Return values of the script
+
 | Code   | Status             | Description                                                                                           |
 | -----: | :----------------: | ----------------------------------------------------------------------------------------------------- |
 | -1     | :x:                | All downloads failed, so starting the update process does not make any sense                          |
 | 0      | :heavy_check_mark: | Process successfully completed                                                                        |
 | 1      | :x:                | Process failed (update failed regardless of the download status)                                      |                                
 | 2      | :warning:          | Process successful even though some definitions could not be downloaded (outdated definitions)        |
+
+#### Event IDs
 
 [Top](#)
 
