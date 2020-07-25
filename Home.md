@@ -56,8 +56,6 @@ There are only a few return values of the client-side script.
 
 The client-side script also writes its events into the *Windows* event log. 
 
-##### Script itself
-
 | ID     | Status               | Description                                                                                           |
 | -----: | :------------------: | ----------------------------------------------------------------------------------------------------- |
 | 100    | :heavy_check_mark:   | Process successfully completed                                                                        |
