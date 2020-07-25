@@ -54,6 +54,21 @@ There are only a few return values of the client-side script.
 
 #### Event IDs
 
+The client-side script also writes its events into the *Windows* event log. 
+
+| ID     | Status               | Description                                                                                           |
+| -----: | :------------------: | ----------------------------------------------------------------------------------------------------- |
+| 100    | :heavy_check_mark:   | Process successfully completed                                                                        |
+| 101    | :information_source: | Update available                                                                                      |
+| 109    | :x:                  | Process failed (update failed regardless of the download status)                                      |
+| 121    | :warning:            | Config key inside config file is does not exist                                                       |
+| 129    | :warning:            | Config file is missing                                                                                |
+| 131    | :warning:            | Download of a definition file failed                                                                  |
+| 138    | :warning:            | At least one download of a definition file failed                                                     |
+| 139    | :x:                  | All downloads of the definition file failed                                                           |
+| 141    | :warning:            | Setting Windows Defender preferences failed                                                           |
+| 149    | :x:                  | Windows Defender definition update failed                                                             |
+
 [Top](#)
 
 ## Required update for old versions
