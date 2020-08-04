@@ -59,7 +59,8 @@ The client-side script also writes its events into the *Windows* event log.
 | ID     | Status               | Description                                                                                           |
 | -----: | :------------------: | ----------------------------------------------------------------------------------------------------- |
 | 100    | :heavy_check_mark:   | Process successfully completed                                                                        |
-| 101    | :information_source: | Update available                                                                                      |
+| 101    | :information_source: | Update for *WiDeRedist* available                                                                     |
+| 102    | :information_source: | Another instance of the *WiDeRedist* client is already running                                        |
 | 109    | :x:                  | Process failed (update failed regardless of the download status)                                      |
 |        |                      |                                                                                                       |
 | 121    | :warning:            | Config key inside config file is does not exist                                                       |
@@ -69,8 +70,8 @@ The client-side script also writes its events into the *Windows* event log.
 | 138    | :warning:            | At least one download of a definition file failed                                                     |
 | 139    | :x:                  | All downloads of the definition file failed                                                           |
 |        |                      |                                                                                                       |
-| 141    | :warning:            | Setting Windows Defender preferences failed                                                           |
-| 149    | :x:                  | Windows Defender definition update failed                                                             |
+| 141    | :warning:            | Setting *Windows Defender* preferences failed                                                         |
+| 149    | :x:                  | Definition update of *Windows Defender* failed                                                        |
 
 [Top](#)
 
