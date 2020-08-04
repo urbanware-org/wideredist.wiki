@@ -44,7 +44,7 @@ There are several return values of the server-side script.
 
 #### Return values
 
-There are only a few return values of the client-side script. These exit codes were derived from those of the server-side script and are not related to the event IDs also listed below.
+There are only a few return values of the client-side script. These exit codes were derived from those of the server-side script and are not related to the [event IDs](#event-ids).
 
 | Code   | Status               | Description                                                                                           |
 | -----: | :------------------: | ----------------------------------------------------------------------------------------------------- |
