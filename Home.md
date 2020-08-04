@@ -46,12 +46,13 @@ There are several return values of the server-side script.
 
 There are only a few return values of the client-side script.
 
-| Code   | Status             | Description                                                                                           |
-| -----: | :----------------: | ----------------------------------------------------------------------------------------------------- |
-| -1     | :x:                | All downloads failed, so starting the update process does not make any sense                          |
-| 0      | :heavy_check_mark: | Process successfully completed                                                                        |
-| 1      | :x:                | Process failed (update failed regardless of the download status)                                      |                                
-| 2      | :warning:          | Process successful even though some definitions could not be downloaded (outdated definitions)        |
+| Code   | Status               | Description                                                                                           |
+| -----: | :------------------: | ----------------------------------------------------------------------------------------------------- |
+| -1     | :x:                  | All downloads failed, so starting the update process does not make any sense                          |
+| 0      | :heavy_check_mark:   | Process successfully completed                                                                        |
+| 1      | :x:                  | Process failed (update failed regardless of the download status)                                      |                                
+| 2      | :warning:            | Process successful even though some definitions could not be downloaded (outdated definitions)        |
+| 255    | :information_source: | Another instance of the *WiDeRedist* client is already running                                        |
 
 #### Event IDs
 
