@@ -38,7 +38,7 @@ There are several return values of the server-side script.
 | 4      | :x:                  | Definition path already exists, but is not a directory               |
 | 5      | :x:                  | Access denied on (...), most likely a permission issue               |
 | 6      | :x:                  | Failed to create the definition path, most likely a permission issue |
-| 7      | :x:                  | Required tool does not seem to installed                             |
+| 7      | :x:                  | Required tool does not seem to be installed                          |
 | 255    | :information_source: | Another instance of *WiDeRedist* is already running                  |
 
 ### Client-side script
