@@ -72,7 +72,7 @@ wget --content-disposition https://github.com/urbanware-org/wideredist/archive/1
 Then, extract the downloaded archive file:
 
 ```bash
-tar xfv wideredist-1.3.0.tar.gz
+tar xfv wideredist-1.4.0.tar.gz
 ```
 
 Create the target directory and copy the relevant files there:
