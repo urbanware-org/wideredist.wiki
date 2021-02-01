@@ -63,10 +63,10 @@ rm -f /var/www/html/defender/test
 
 ## Server-side script and config
 
-First, download the latest *WiDeRedist* version (in this example version **1.3.0**):
+First, download the latest *WiDeRedist* version (in this example version **1.4.0**):
 
 ```bash
-wget --content-disposition https://github.com/urbanware-org/wideredist/archive/1.3.0.tar.gz
+wget --content-disposition https://github.com/urbanware-org/wideredist/archive/1.4.0.tar.gz
 ```
 
 Then, extract the downloaded archive file:
@@ -79,13 +79,13 @@ Create the target directory and copy the relevant files there:
 
 ```bash
 mkdir /opt/wideredist
-cp -f wideredist-1.3.0/server/* /opt/wideredist/
+cp -f wideredist-1.4.0/server/* /opt/wideredist/
 ```
 
 You can delete the downloaded file and its extracted contents again if you want:
 
 ```bash
-rm -fR wideredist-1.3.0*
+rm -fR wideredist-1.4.0*
 ````
 
 Switch to the target directory and list its content
