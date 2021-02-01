@@ -71,7 +71,9 @@ When done with the config, manually run the script as follows to see if it works
 
 ## Update the server automatically
 
-The *WiDeRedist* tool can also be updated automatically. Even though it worked so far in the past, the feature is still experimental and thus used at own risk. Notice that this will only affect the script file, so your config file will be kept untainted.
+The *WiDeRedist* tool can also be updated automatically. This will only affect the script file, so your config file will be kept untainted.
+
+Notice that even though it worked so far in the past, the feature is still experimental and thus used at own risk.
 
 ### Enable automatic updates
 
