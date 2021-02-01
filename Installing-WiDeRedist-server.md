@@ -97,9 +97,10 @@ ls -l
 
 There should be three files:
 
-*   ```wideredist.sh``` (the server-side script file)
-*   ```wideredist.conf``` (the corresponding config file)
-*   ```wideredist.conf.default``` (a sample config file containing the default values)
+*   `wideredist.sh` (the server-side script file)
+*   `wideredist.conf` (the corresponding config file)
+*   `wideredist.conf.default` (the sample config file containing the default values)
+*   `wideredist.urls` (the config file containing the download URLs)
 
 The script file should already be executable. If not (for whatever reason), run the following command to set the executable flag:
 
