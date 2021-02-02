@@ -70,6 +70,7 @@ The client-side script also writes its events into the *Windows* event log.
 | 129    | :warning:            | Config file is missing                                                                                |
 |        |                      |                                                                                                       |
 | 131    | :warning:            | Download of a definition file failed                                                                  |
+| 132    | :information_source: | Download of 32-bit platform definition files skipped                                                  |
 | 138    | :warning:            | At least one download of a definition file failed                                                     |
 | 139    | :x:                  | All downloads of the definition file failed                                                           |
 |        |                      |                                                                                                       |
