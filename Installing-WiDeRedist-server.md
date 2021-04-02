@@ -19,6 +19,8 @@ The project does not have many requirements on ***Linux*** and ***BSD***:
 
 Notice that you need **root** privileges for the installation and configuration.
 
+In the installation steps, `sudo` is being used to execute certain commands which can be omitted in case you already are logged in as **root**.
+
 [Top](#)
 
 ## Web server
@@ -42,13 +44,13 @@ server {
 When finished, restart the web server and create the corresponding directory
 
 ```bash
-mkdir -p /var/www/html/defender
+sudo mkdir -p /var/www/html/defender
 ```
 
 with the temporary file called `test` inside it:
 
 ```bash
-touch /var/www/html/defender/test
+sudo touch /var/www/html/defender/test
 ```
 
 Now you can test if the web server works by restarting its service, opening a browser and navigating to the corresponding URL, for example `http://192.168.2.1:8080`. You should see a typical index page with the heading `Index of /` there and the `test` file listed below.
@@ -56,38 +58,44 @@ Now you can test if the web server works by restarting its service, opening a br
 After that, you can remove the temporary file again:
 
 ```bash
-rm -f /var/www/html/defender/test
+sudo rm -f /var/www/html/defender/test
 ```
 
 [Top](#)
 
 ## Server-side script and config
 
-First, download the latest *WiDeRedist* version. As already mentioned, **root** privileges are required for the installation and configuration, however, it is recommended to download the file as a user without those (if existing).
+First, download the latest *WiDeRedist* version.
 
- (in this example version **1.4.0**):
+Set a variable that contains the version number. For example, to download version **1.4.4** use the following command (without any spaces).
 
 ```bash
-wget --content-disposition https://github.com/urbanware-org/wideredist/archive/1.4.0.tar.gz
+version="1.4.4"
+```
+
+As already mentioned, **root** privileges are required for the installation and configuration, however, it is recommended to download the file as a user without those (if existing). For this reason there is no `sudo` before the `wget` command. Extracting also does not require **root** privileges.
+
+```bash
+wget --content-disposition https://github.com/urbanware-org/wideredist/archive/${version}.tar.gz
 ```
 
 Then, extract the downloaded archive file:
 
 ```bash
-tar xfv wideredist-1.4.0.tar.gz
+tar xfv wideredist-${version}.tar.gz
 ```
 
 Create the target directory and copy the relevant files there:
 
 ```bash
-mkdir /opt/wideredist
-cp -f wideredist-1.4.0/server/* /opt/wideredist/
+sudo mkdir /opt/wideredist
+sudo cp -f wideredist-${version}/server/* /opt/wideredist/
 ```
 
 You can delete the downloaded file and its extracted contents again if you want:
 
 ```bash
-rm -fR wideredist-1.4.0*
+sudo rm -fR wideredist-${version}*
 ````
 
 Switch to the target directory and list its content
@@ -107,7 +115,7 @@ There should be four files:
 The script file should already be executable. If not (for whatever reason), run the following command to set the executable flag:
 
 ```bash
-chmod +x wideredist.sh
+sudo chmod +x wideredist.sh
 ```
 
 Inside the `wideredist.conf` file you can set the directory where the definition files should be downloaded to and proxy settings (if required). You can simply edit the file with the editor of your choice (e.g. ```nano``` or ```vim```) and adjust the settings so they satisfy your needs. Maybe you don't have to change anything, but that depends on your environment.
@@ -117,7 +125,7 @@ Notice that if you change the definition path inside the config file, you also h
 When done with the config, manually run the script as follows to see if it works as expected:
 
 ```bash
-./wideredist.sh
+sudo ./wideredist.sh
 ```
 
 In case the download fails, check if the settings inside `wideredist.conf` are correct and that the system is able to access the internet.
