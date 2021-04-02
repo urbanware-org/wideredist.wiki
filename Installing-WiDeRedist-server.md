@@ -63,7 +63,9 @@ rm -f /var/www/html/defender/test
 
 ## Server-side script and config
 
-First, download the latest *WiDeRedist* version (in this example version **1.4.0**):
+First, download the latest *WiDeRedist* version. As already mentioned, **root** privileges are required for the installation and configuration, however, it is recommended to download the file as a user without those (if existing).
+
+ (in this example version **1.4.0**):
 
 ```bash
 wget --content-disposition https://github.com/urbanware-org/wideredist/archive/1.4.0.tar.gz
@@ -95,7 +97,7 @@ cd /opt/wideredist
 ls -l
 ```
 
-There should be three files:
+There should be four files:
 
 *   `wideredist.sh` (the server-side script file)
 *   `wideredist.conf` (the corresponding config file)
