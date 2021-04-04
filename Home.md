@@ -9,7 +9,7 @@
 
 ## Documentation
 
-You can find the usage information inside this wiki (see sidebar).
+See the sidebar for the corresponding usage information page.
 
 [Top](#)
 
