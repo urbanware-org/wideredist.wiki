@@ -82,7 +82,7 @@ sudo ./wideredist.sh
 
 The *WiDeRedist* tool can also be updated automatically. This will only affect the script file, so your config file will be kept untainted.
 
-Notice that even though it worked so far in the past, the feature is being used at own risk.
+Notice that even though it worked so far in the past, the feature is used at own risk.
 
 ### Enable automatic updates
 
