@@ -26,8 +26,6 @@ The project does not have many requirements on ***Linux*** and ***BSD***:
 *   The `wget` package (should already be pre-installed, also depending on the distribution).
 *   The *Bash* shell (default in most *Linux* distributions, but usually not on *BSD*).
 
-
-
 [Top](#)
 
 ## Web server
