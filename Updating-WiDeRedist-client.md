@@ -9,9 +9,9 @@
 
 ## Check for updates
 
-The *WiDeRedist* server automatically checks for an update every time it is downloading definitions.
+If not explicitly disabled, the *WiDeRedist* server automatically checks for an update every time it is downloading definitions.
 
-In case there is one, the new version number will be written into the file `version.dat` on the web server, that is being read by the client-side script which shows a notice if a newer version is available.
+In case there is one, the new version number will be written into the file `version.dat` on the web server, that is also being read by the client-side script which shows a notice if a newer version is available.
 
 So, no matter which of the scripts you start manually (recommended once in a while), you can see if there is an update available. Otherwise there is no update related output at all.
 
@@ -29,13 +29,13 @@ Rename the config file of the latest version from `Update.ini` to e.g. `LatestUp
 
 Compare the contents of both config files (e.g. to see if there are new options) and if necessary, adjust the settings in your config file so they satisfy your needs. Maybe you do not have to change anything, but that depends on your environment.
 
-After that, you can delete the `LatestUpdate.ini` file if you want. When done with the config, manually run the script to see if it works as expected.
+When done with the config, manually run the script to see if it works as expected. If so, you can delete the `LatestUpdate.ini` file if you want.
 
 [Top](#)
 
 ## Update the client manually using the *WiDeRedist* server
 
-Use your browser and navigate to your *WiDeRedist* server. In the resulting index page you can find the directory `client`.
+Use your browser and navigate to your *WiDeRedist* server. In the resulting index page you can find the directory `client`. If this directory is missing, the server-side update check feature on the has been disabled.
 
 Inside that directory there are two files that need to be downloaded:
 
