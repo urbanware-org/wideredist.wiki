@@ -1,12 +1,21 @@
 # Installing *WiDeRedist* server
 
 **Table of contents**
+*   [Permission notice](#permission-notice)
 *   [Requirements](#requirements)
 *   [Web server](#web-server)
 *   [Server-side script and config](#server-side-script-and-config)
 *   [Cronjob](#cronjob)
 
 ----
+
+## Permission notice
+
+You will need **root** privileges for some installation and configuration steps.
+
+In the installation steps, `sudo` is being used to execute certain commands which can be omitted in case you already are logged in as **root**.
+
+[Top](#)
 
 ## Requirements
 
@@ -17,9 +26,7 @@ The project does not have many requirements on ***Linux*** and ***BSD***:
 *   The `wget` package (should already be pre-installed, also depending on the distribution).
 *   The *Bash* shell (default in most *Linux* distributions, but usually not on *BSD*).
 
-Notice that you need **root** privileges for the installation and configuration.
 
-In the installation steps, `sudo` is being used to execute certain commands which can be omitted in case you already are logged in as **root**.
 
 [Top](#)
 
