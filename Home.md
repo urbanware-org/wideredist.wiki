@@ -9,15 +9,7 @@
 
 ## Documentation
 
-### Installing *WiDeRedist*
-
-*   [Server side](Installing-wideredist-server)
-*   [Client side](Installing-wideredist-client)
-
-### Updating *WiDeRedist*
-
-*   [Server side](Updating-wideredist-server)
-*   [Client side](Updating-wideredist-client)
+You can find the usage information inside this wiki (see sidebar).
 
 [Top](#)
 
