@@ -1,11 +1,20 @@
 # Updating *WiDeRedist* server
 
 **Table of contents**
+*   [Permission notice](#permission-notice)
 *   [Check for updates](#check-for-updates)
 *   [Update the server manually](#update-the-server-manually)
 *   [Update the server automatically](#update-the-server-automatically)
 
 ----
+
+## Permission notice
+
+You will need **root** privileges for some installation and configuration steps.
+
+In the installation steps, `sudo` is being used to execute certain commands which can be omitted in case you already are logged in as **root**.
+
+[Top](#)
 
 ## Check for updates
 
@@ -15,13 +24,13 @@ The new version number will be written into the file `version.dat` on the web se
 
 ### Disable update check
 
-You can disable the update check, which is not recommended. To do this, edit the `wideredist.conf` config file and set the value of `wideredist_update_check` from `1` to `0`.
+You can disable the update check, which is not recommended. In order to do this, edit the `wideredist.conf` config file and set the value of `wideredist_update_check` from `1` to `0`.
 
 ```bash
 wideredist_update_check=0
 ```
 
-When running the server-side script the next time, the `version.dat` file will be deleted so the client-side script will (or can) not return any update information either.
+When running the server-side script the next time, the `version.dat` file will be deleted so the client-side script will (and can) not return any update information either.
 
 [Top](#)
 
@@ -31,7 +40,7 @@ First of all, backup of your config file:
 
 ```bash
 cd /opt/wideredist
-mv wideredist.conf wideredist.conf.backup
+sudo mv wideredist.conf wideredist.conf.backup
 ```
 
 Then, download the latest version, extract the archive and copy the relevant files into the target directory as described in the [installation instructions](https://github.com/urbanware-org/wideredist/wiki/Installing-WiDeRedist-server#server-side-script-and-config).
@@ -39,7 +48,7 @@ Then, download the latest version, extract the archive and copy the relevant fil
 After that you have restore your previously backed up config.
 
 ```bash
-mv -f wideredist.conf.backup wideredist.conf
+sudo mv -f wideredist.conf.backup wideredist.conf
 ```
 
 You may compare the default config file from the latest version with yours (e.g. to see if there are new options) which can be done using the following command:
@@ -64,7 +73,7 @@ If necessary, edit your config file and adjust the settings so they satisfy your
 When done with the config, manually run the script as follows to see if it works as expected:
 
 ```bash
-./wideredist.sh
+sudo ./wideredist.sh
 ```
 
 [Top](#)
@@ -73,7 +82,7 @@ When done with the config, manually run the script as follows to see if it works
 
 The *WiDeRedist* tool can also be updated automatically. This will only affect the script file, so your config file will be kept untainted.
 
-Notice that even though it worked so far in the past, the feature is still experimental and thus used at own risk.
+Notice that even though it worked so far in the past, the feature is being used at own risk.
 
 ### Enable automatic updates
 
@@ -121,7 +130,7 @@ If necessary, edit your config file and adjust the settings so they satisfy your
 When done with the config, manually run the script as follows to see if it works as expected:
 
 ```bash
-./wideredist.sh
+sudo ./wideredist.sh
 ```
 
 [Top](#)
