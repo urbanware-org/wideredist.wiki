@@ -1,6 +1,10 @@
 # *WiDeRedist* client-side return codes
 
-There are several return values and event IDs from the server-side script to determine its status.
+**Table of contents**
+*   [Exit codes](#exit-codes)
+*   [Event IDs](#event-ids)
+
+----
 
 ## Exit codes
 
@@ -14,7 +18,7 @@ There are only a few exit codes in the client-side script. These were derived fr
 | 2      | :warning:            | Process successful even though some definitions could not be downloaded (outdated definitions)        |
 | 255    | :information_source: | Another instance of the *WiDeRedist* client is already running                                        |
 
-## Event IDs
+### Event IDs
 
 The client-side script also writes its events into the *Windows* event log. 
 
