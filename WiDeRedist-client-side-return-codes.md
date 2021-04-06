@@ -1,4 +1,4 @@
-# *WiDeRedist* client-side return codes
+# *WiDeRedist* client-side return and status codes
 
 **Table of contents**
 *   [Exit codes](#exit-codes)
