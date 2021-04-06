@@ -12,4 +12,4 @@
 
 * [Installing *WiDeRedist* client](Installing-WiDeRedist-client)
 * [Updating *WiDeRedist* client](Updating-WiDeRedist-client)
-* [Return codes](WiDeRedist-client-side-return-codes)
+* [Return and status codes](WiDeRedist-client-side-return-and-status-codes)
