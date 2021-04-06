@@ -35,7 +35,7 @@ The client-side script also writes its events into the *Windows* event log.
 | 131    | :warning:            | Download of a definition file failed                                                                  |
 | 132    | :information_source: | Download of 32-bit platform definition files skipped                                                  |
 | 138    | :warning:            | At least one download of a definition file failed                                                     |
-| 139    | :x:                  | All downloads of the definition file failed                                                           |
+| 139    | :x:                  | All definition file downloads failed                                                                  |
 |        |                      |                                                                                                       |
 | 141    | :warning:            | Setting *Windows Defender* preferences failed                                                         |
 | 149    | :x:                  | Definition update of *Windows Defender* failed                                                        |
