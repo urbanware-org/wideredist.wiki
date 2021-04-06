@@ -1,5 +1,7 @@
 # *WiDeRedist* client-side return codes
 
+There are several return values and event IDs from the server-side script to determine its status.
+
 ## Exit codes
 
 There are only a few exit codes in the client-side script. These were derived from those of the server-side script and are not related to the [event IDs](#event-ids).
