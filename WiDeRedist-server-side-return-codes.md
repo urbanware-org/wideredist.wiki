@@ -1,4 +1,4 @@
-## *WiDeRedist* server-side return codes
+# *WiDeRedist* server-side return codes
 
 There are several return values from the server-side script to determine its status.
 
