@@ -12,7 +12,7 @@
 
 Notes before following this guide:
 
-*   You should read (and understand) the [installation instructions](../Installing-WiDeRedist-server) first.
+*   You should read (and understand) the [general installation instructions](../Installing-WiDeRedist-server) first.
 *   This guide was written for *FreeBSD* 13.
 *   It uses the *nginx* web server.
 
