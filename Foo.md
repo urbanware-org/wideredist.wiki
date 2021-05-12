@@ -8,6 +8,8 @@ First of all, install the required packages:
 pkg install nginx rsync wget
 ```
 
+[Top](#)
+
 ## Web server configuration
 
 First, edit the main config file `/usr/local/etc/nginx/nginx.conf`. Scoll down to the bottom of the file, which ends with a line containing just single curly bracket (`}`).
@@ -41,6 +43,8 @@ and make it start automatically on boot:
 ```bash
 sysrc nginx_enable=YES
 ```
+
+[Top](#)
 
 ## Install *WiDeRedist*
 
@@ -84,3 +88,5 @@ rm -fR wideredist-${version}*
 vim /usr/local/opt/wideredist/wideredist.conf
 
 /usr/local/www/defender
+
+[Top](#)
