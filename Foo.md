@@ -1,10 +1,10 @@
-# Installation guide for *FreeBSD*
+# Installation guide for *WiDeRedist* on *FreeBSD*
 
 **Table of contents**
 *   [Preliminary remarks](#preliminary-remarks)
 *   [Required packages](#required-packages)
 *   [Web server](#web-server)
-*   [*WiDeRedist* server side](#wideredist-server-side)
+*   [Installation](#installation)
 
 ----
 
@@ -64,7 +64,7 @@ service nginx restart
 
 [Top](#)
 
-## *WiDeRedist* server
+## Installation
 
 ### Download and extract the archive
 
