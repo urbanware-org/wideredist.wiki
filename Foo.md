@@ -78,7 +78,7 @@ Create the target directory and copy the relevant files there:
 ```bash
 mkdir /usr/local/opt/wideredist
 cp -f wideredist-${version}/server/* /usr/local/opt/wideredist/
-
+```
 You can delete the downloaded file and its extracted contents again if you want:
 
 ```bash
