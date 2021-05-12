@@ -1,8 +1,26 @@
-# Installation guide for *FreeBSD* 13
+# Installation guide for *FreeBSD*
+
+**Table of contents**
+*   [Preliminary remarks](#preliminary-remarks)
+*   [Required packages](#required-packages)
+*   [Web server](#web-server)
+*   [*WiDeRedist* server side](#wideredist-server-side)
+
+----
+
+## Preliminary remarks
+
+Notes before following this guide:
+
+*   You should read (and understand) the [installation instructions](../Installing-WiDeRedist-server) first.
+*   This guide was written for *FreeBSD* 13.
+*   It uses the *nginx* web server.
+
+[Top](#)
 
 ## Required packages
 
-In order to use *WiDeRedist*, some packages need to be installed:
+Some packages need to be installed to make the *WiDeRedist* server side work.
 
 ```
 pkg install nginx rsync wget
@@ -10,9 +28,15 @@ pkg install nginx rsync wget
 
 [Top](#)
 
-## Web server configuration
+## Web server
 
-First, edit the main config file `/usr/local/etc/nginx/nginx.conf`. Scoll down to the bottom of the file, which ends with a line containing just single curly bracket (`}`).
+First, enable the *nginx* web server service:
+
+```bash
+sysrc nginx_enable=YES
+```
+
+Then, edit the main config file `/usr/local/etc/nginx/nginx.conf`. Scoll down to the bottom of the file, which ends with a line containing just single curly bracket (`}`).
 
 Above that bracket, add the following lines:
 
@@ -26,27 +50,21 @@ Above that bracket, add the following lines:
     }
 ```
 
-Save and close the file. Next, create the given web server root directory:
+Save and close the file. Next, create the given web server root directory
 
 ```bash
 mkdir -p /usr/local/www/defender
 ```
 
-Restart the *nginx* web server service
+and restart the web server service:
 
 ```bash
 service nginx restart
 ```
 
-and make it start automatically on boot:
-
-```bash
-sysrc nginx_enable=YES
-```
-
 [Top](#)
 
-## Install *WiDeRedist*
+## *WiDeRedist* server
 
 ### Download and extract the archive
 
@@ -76,36 +94,50 @@ When the download has finished, extract it:
 tar xfv wideredist-${version}.tar.gz
 ```
 
-### Install
+### Installation of the server components
 
-Create the directory for the *WiDeRedist* server-side script and its configs and move the extracted files there:
+Create the directory for the *WiDeRedist* server-side script and its configs and move the extracted files there: 
 
 ```bash
 mkdir -p /usr/local/opt/wideredist
 mv wideredist-${version}/server/* /usr/local/opt/wideredist/
 ```
 
-Delete 
+The remaining files from the extracted archive as well as the archive itself are useless and can be deleted again:
 
 ```bash
 rm -fR wideredist-${version}
 ```
 
+### Configuration
 
-Create the target directory and copy the relevant files there:
-
-```bash
-mkdir /usr/local/opt/wideredist
-cp -f wideredist-${version}/server/* /usr/local/opt/wideredist/
-```
-You can delete the downloaded file and its extracted contents again if you want:
+Edit the `/usr/local/opt/wideredist/wideredist.conf` file. You can find the following line there:
 
 ```bash
-rm -fR wideredist-${version}*
+definition_path="/var/www/html/defender"
 ```
 
-vim /usr/local/opt/wideredist/wideredist.conf
+Change it as follows
 
-/usr/local/www/defender
+```bash
+definition_path="/usr/local/www/defender"
+```
+
+save the file and exit.
 
 [Top](#)
+
+
+/opt/wideredist/wideredist.sh
+
+## Cronjob
+
+Finally, you may add a cronjob to `/etc/crontab` to automatically download the latest definitions, e.g. each hour:
+
+```bash
+# Download and redistribute latest Windows Defender definitions
+0 * * * * root /opt/wideredist/wideredist.sh &>/dev/null
+```
+
+[Top](#)
+
