@@ -2,7 +2,7 @@
 
 ## Required packages
 
-First of all, install the required packages:
+In order to use *WiDeRedist*, some packages need to be installed:
 
 ```
 pkg install nginx rsync wget
@@ -48,12 +48,9 @@ sysrc nginx_enable=YES
 
 ## Install *WiDeRedist*
 
-If not already existing, create the directory for optionally installed software and go there.
+### Download and extract the archive
 
-```bash
-mkdir -p /usr/local/opt
-cd /usr/local/opt/
-```
+:warning: This step should not be done with a user that has administrative privileges (if existing).
 
 Set a variable that contains the version number. For example, to download version 1.4.4 use the following command (without any spaces).
 
@@ -61,17 +58,39 @@ Set a variable that contains the version number. For example, to download versio
 version="1.4.4"
 ```
 
-Then, download the corresponding archive
+Next, go to the temporary directory
+
+```bash
+cd /tmp/
+```
+
+and download the corresponding archive:
  
 ```bash
 wget --content-disposition https://github.com/urbanware-org/wideredist/archive/${version}.tar.gz
 ```
 
-and extract it:
+When the download has finished, extract it:
 
 ```bash
 tar xfv wideredist-${version}.tar.gz
 ```
+
+### Install
+
+Create the directory for the *WiDeRedist* server-side script and its configs and move the extracted files there:
+
+```bash
+mkdir -p /usr/local/opt/wideredist
+mv wideredist-${version}/server/* /usr/local/opt/wideredist/
+```
+
+Delete 
+
+```bash
+rm -fR wideredist-${version}
+```
+
 
 Create the target directory and copy the relevant files there:
 
