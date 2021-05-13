@@ -9,7 +9,7 @@
 
 ## Requirements
 
-Before installing the *WiDeRedist* client, the corresponding [server](Installing-wideredist-server) must be installed and running. After the server side download has been completed successfully, you can proceed installing the client as described below.
+Before installing the *WiDeRedist* client, the corresponding *WiDeRedist* server must be installed and running. After the server side download has been completed successfully, you can proceed installing the client as described below.
 
 There are two software requirements which should already be pre-installed on current ***Windows*** operating systems:
 
