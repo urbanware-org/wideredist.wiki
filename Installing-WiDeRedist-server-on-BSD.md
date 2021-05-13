@@ -13,9 +13,7 @@
 
 ## Permission notice
 
-You will need **root** privileges for most installation and configuration steps.
-
-However, this tutorial assumes that the user is logged in as **root**, which is why `sudo` is omitted here.
+You will need **root** privileges for most installation and configuration steps, so this tutorial assumes that the user is logged in as **root**.
 
 [Top](#)
 
