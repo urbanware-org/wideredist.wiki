@@ -145,9 +145,9 @@ definition_path="/usr/local/www/defender"
 
 Save the file and exit.
 
-### Manual execution
+### Function test
 
-Run the *WiDeRedist* server-side script as follows:
+After finishing the configuration steps, run the *WiDeRedist* server-side script as follows:
 
 ```bash
 /usr/local/opt/wideredist/wideredist.sh
