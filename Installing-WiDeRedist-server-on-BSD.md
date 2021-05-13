@@ -74,7 +74,7 @@ mkdir -p /usr/local/www/defender
 
 ### Function test
 
-Create a test file inside the root directory of the web server:
+Create a temporary test file inside the root directory of the web server:
 
 ```bash
 touch /usr/local/www/defender/test
