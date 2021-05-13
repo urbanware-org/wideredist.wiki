@@ -1,4 +1,4 @@
-# Installing *WiDeRedist* server
+# Installing *WiDeRedist* server on *Linux*
 
 **Table of contents**
 *   [Permission notice](#permission-notice)
@@ -19,12 +19,12 @@ In the installation steps, `sudo` is being used to execute certain commands whic
 
 ## Requirements
 
-The project does not have many requirements on ***Linux*** and ***BSD***:
+The project does not have many requirements:
 
-*   Some web server such as *Apache* or *nginx* (latter has been used in development).
+*   Some web server such as *Apache* or *nginx* (latter has been used in development and in this guide).
 *   The `rsync` package (should already be pre-installed, depending on the distribution).
 *   The `wget` package (should already be pre-installed, also depending on the distribution).
-*   The *Bash* shell (default in most *Linux* distributions, but usually not on *BSD*).
+*   The *Bash* shell (default in most *Linux* distributions).
 
 [Top](#)
 
