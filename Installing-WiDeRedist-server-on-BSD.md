@@ -94,7 +94,7 @@ rm -f /usr/local/www/defender/test
 
 ### Download and extract the archive
 
-First, download the latest WiDeRedist version.
+First, download the latest *WiDeRedist* version.
 
 Set a variable that contains the version number. For example, to download version 1.4.4 use the following command (without any spaces).
 
@@ -103,7 +103,7 @@ version="1.4.4"
 ```
 
 As already mentioned, **root** privileges are required for the installation and configuration, however, it is recommended to download the file as a user without those (if existing).
- 
+
 ```bash
 wget --content-disposition https://github.com/urbanware-org/wideredist/archive/${version}.tar.gz
 ```
