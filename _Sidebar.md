@@ -4,10 +4,14 @@
 
 **Server side**
 
-* [Installing *WiDeRedist* server (*Linux*)](Installing-WiDeRedist-server-on-Linux)
-* [Installing *WiDeRedist* server (*BSD*)](Installing-WiDeRedist-server-on-BSD)
-* [Updating *WiDeRedist* server (*Linux*)](Updating-WiDeRedist-server-on-Linux)
-* [Updating *WiDeRedist* server (*BSD*)](Updating-WiDeRedist-server-on-BSD)
+* *Linux*
+    * [Installing *WiDeRedist* server (*Linux*)](Installing-WiDeRedist-server-on-Linux)
+    * [Updating *WiDeRedist* server (*Linux*)](Updating-WiDeRedist-server-on-Linux)
+
+* *BSD*
+    * [Installing *WiDeRedist* server (*BSD*)](Installing-WiDeRedist-server-on-BSD)
+    * [Updating *WiDeRedist* server (*BSD*)](Updating-WiDeRedist-server-on-BSD)
+
 * [Exit codes](WiDeRedist-server-side-exit-codes)
 
 **Client side**
