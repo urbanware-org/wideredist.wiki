@@ -90,20 +90,20 @@ Then, extract the downloaded archive file:
 tar xfv wideredist-${version}.tar.gz
 ```
 
-Create the target directory and copy the relevant files there:
+Create the target directory and move the relevant files there:
 
 ```bash
 sudo mkdir /opt/wideredist
-sudo cp -f wideredist-${version}/server/* /opt/wideredist/
+sudo mv wideredist-${version}/server/* /opt/wideredist/
 ```
 
-You can delete the downloaded file and its extracted contents again if you want:
+The remaining files from the extracted archive as well as the archive itself are useless and can be deleted again:
 
 ```bash
 sudo rm -fR wideredist-${version}*
 ````
 
-Switch to the target directory and list its content
+Switch to the target directory and list its content:
 
 ```bash
 cd /opt/wideredist
