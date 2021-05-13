@@ -94,7 +94,7 @@ rm -f /usr/local/www/defender/test
 
 ### Download and extract the archive
 
-Set a variable that contains the version number. For example, to download version 1.4.4 use the following command (without any spaces).
+Set a variable that contains the version number. For example, to download version **1.4.4** use the following command (without any spaces).
 
 ```bash
 version="1.4.4"
