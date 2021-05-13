@@ -11,7 +11,7 @@
 
 Before installing the *WiDeRedist* client, the corresponding *WiDeRedist* server must be installed and running. After the server side download has been completed successfully, you can proceed installing the client as described below.
 
-There are two software requirements which already are pre-installed on current **Windows** operating systems:
+There are two software requirements which already are pre-installed on current *Windows* operating systems:
 
 *   *Windows Defender*
 *   *PowerShell*
