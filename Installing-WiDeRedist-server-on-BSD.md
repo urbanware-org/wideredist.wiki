@@ -66,7 +66,7 @@ When done, save and close the file and restart the web server service:
 service nginx restart
 ```
 
-Next, create the root directory of the web server:
+Create the root directory of the web server:
 
 ```bash
 mkdir -p /usr/local/www/defender
