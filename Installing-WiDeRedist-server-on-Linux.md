@@ -32,7 +32,7 @@ The project does not have many requirements:
 
 As already mentioned above, you need a web server to provide the downloaded definitions.
 
-Please do not ask me about the base configuration of a web server, as there are plenty how-tos online.
+Please do not ask me about the base configuration of a web server, as there are plenty how-tos online. Depending on the distribution, the paths and commands for configuring and controlling the services may differ.
 
 Below is a sample site config file for *nginx* listening on port 8080 using `/var/www/html/defender` as document root.
 
