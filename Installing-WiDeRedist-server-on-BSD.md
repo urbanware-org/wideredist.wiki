@@ -161,7 +161,7 @@ This must be changed to the following:
 definition_path="/usr/local/www/defender"
 ```
 
-Adjust the settings in the file so they satisfy your needs (e.g. proxy settings, if required). Maybe you don't have to change anything else, but that depends on your environment.
+Adjust the further settings in the file so they satisfy your needs (e.g. proxy settings, if required). Maybe you don't have to change anything else, but that depends on your environment.
 
 Save the file and exit.
 
