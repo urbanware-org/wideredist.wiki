@@ -4,7 +4,7 @@
 
 **Server side**
 
-* [Installing *WiDeRedist* server](Installing-WiDeRedist-server)
+* [Installing *WiDeRedist* server (Linux)](Installing-WiDeRedist-server-on-Linux)
 * [Updating *WiDeRedist* server](Updating-WiDeRedist-server)
 * [Exit codes](WiDeRedist-server-side-exit-codes)
 
