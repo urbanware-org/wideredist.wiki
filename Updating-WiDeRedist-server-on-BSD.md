@@ -1,4 +1,4 @@
-# Updating *WiDeRedist* server on *Linux*
+# Updating *WiDeRedist* server on *BSD*
 
 **Table of contents**
 *   [Permission notice](#permission-notice)
