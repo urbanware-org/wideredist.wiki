@@ -6,7 +6,9 @@
 *   [Permission notice](#permission-notice)
 *   [Requirements](#requirements)
 *   [Web server](#web-server)
-*   [Server-side script and config](#server-side-script-and-config)
+*   [Installation](#installation)
+*   [Configuration](#configuration)
+*   [Manual execution](#manual-execution)
 *   [Cronjob](#cronjob)
 
 ----
