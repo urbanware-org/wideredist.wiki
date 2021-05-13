@@ -8,7 +8,7 @@
 
 ## Documentation
 
-See the sidebar for the corresponding usage information page.
+See the sidebar for the corresponding usage information page. :arrow_right: 
 
 [Top](#)
 
