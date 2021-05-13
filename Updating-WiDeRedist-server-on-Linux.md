@@ -36,14 +36,14 @@ When running the server-side script the next time, the `version.dat` file will b
 
 ## Update the server manually
 
-First of all, backup of your config file:
+First of all, backup your config file:
 
 ```bash
 cd /opt/wideredist
 sudo mv wideredist.conf wideredist.conf.backup
 ```
 
-Then, download the latest version, extract the archive and copy the relevant files into the target directory as described in the [installation instructions](https://github.com/urbanware-org/wideredist/wiki/Installing-WiDeRedist-server#server-side-script-and-config).
+Then, download the latest version, extract the archive and copy the relevant files into the target directory as described in the [installation instructions](https://github.com/urbanware-org/wideredist/wiki/Installing-WiDeRedist-server-on-Linux#server-side-script-and-config).
 
 After that you have restore your previously backed up config.
 
