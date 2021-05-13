@@ -6,9 +6,7 @@
 *   [Permission notice](#permission-notice)
 *   [Requirements](#requirements)
 *   [Web server](#web-server)
-*   [Installation](#installation)
-*   [Configuration](#configuration)
-*   [Manual execution](#manual-execution)
+*   [Server-side script and config](#server-side-script-and-config)
 *   [Cronjob](#cronjob)
 
 ----
@@ -79,7 +77,7 @@ service nginx restart
 Create a test file inside the root directory of the webserver:
 
 ```bash
-touch /var/www/html/defender/test
+touch /usr/local/www/defender/test
 ```
 
 Now you can test if the web server works by opening a browser and navigating to the corresponding URL, for example `http://192.168.2.1:8080`. You should see a typical index page with the heading `Index of /` there and the `test` file listed below.
@@ -92,7 +90,7 @@ rm -f /usr/local/www/defender/test
 
 [Top](#)
 
-## Installation
+## Server-side script and config
 
 ### Download and extract the archive
 
@@ -131,7 +129,7 @@ The remaining files from the extracted archive as well as the archive itself are
 rm -fR wideredist-${version}
 ```
 
-## Configuration
+### Configuration
 
 Edit the `/usr/local/opt/wideredist/wideredist.conf` file. You can find the following line there:
 
@@ -147,9 +145,7 @@ definition_path="/usr/local/www/defender"
 
 Save the file and exit.
 
-[Top](#)
-
-## Manual execution
+### Manual execution
 
 Run the *WiDeRedist* server-side script as follows:
 
