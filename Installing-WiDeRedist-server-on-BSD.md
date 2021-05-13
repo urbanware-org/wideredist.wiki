@@ -22,19 +22,21 @@ You will need **root** privileges for most installation and configuration steps,
 The project does not have many requirements:
 
 *   Some web server such as *Apache* or *nginx* (latter has been used in development and in this guide).
-*   The `rsync` package (should already be pre-installed, depending on the distribution).
-*   The `wget` package (should already be pre-installed, also depending on the distribution).
-*   The *Bash* shell (is not pre-installed already).
+*   The `rsync` package (should already be pre-installed).
+*   The `wget` package (must be installed manually).
+*   The *Bash* shell (must be installed manually).
 
-Simply install them using the `pkg` package manager:
+Simply install them using the package manager:
 
 ```
-pkg install nginx rsync wget
+pkg install bash nginx rsync wget
 ```
 
 [Top](#)
 
 ## Web server
+
+As already mentioned above, you need a web server to provide the downloaded definitions.
 
 ### Configuration
 
@@ -44,7 +46,7 @@ First, enable the *nginx* web server service:
 sysrc nginx_enable=YES
 ```
 
-Then, edit its main config file `/usr/local/etc/nginx/nginx.conf`. Scoll down to the bottom of the file, which ends with a line containing just single curly bracket (`}`).
+Then, edit its main config file `/usr/local/etc/nginx/nginx.conf` with the editor of your choice. Scoll down to the bottom of the file, which ends with a line containing just single curly bracket (`}`).
 
 Above that bracket, add the following lines:
 
@@ -58,21 +60,21 @@ Above that bracket, add the following lines:
     }
 ```
 
-Save and close the file. Next, create the given web server root directory
-
-```bash
-mkdir -p /usr/local/www/defender
-```
-
-and restart the web server service:
+When done, save and close the file and restart the web server service:
 
 ```bash
 service nginx restart
 ```
 
-### Test file
+Next, create the root directory of the web server:
 
-Create a test file inside the root directory of the webserver:
+```bash
+mkdir -p /usr/local/www/defender
+```
+
+### Function test
+
+Create a test file inside the root directory of the web server:
 
 ```bash
 touch /usr/local/www/defender/test
@@ -100,7 +102,7 @@ Set a variable that contains the version number. For example, to download versio
 version="1.4.4"
 ```
 
-As already mentioned, **root** privileges are required for the installation and configuration, however, it is recommended to download the file as a user without those (if existing).
+As already mentioned, **root** privileges are required for the installation and configuration, however, it is recommended to download the file as a user without those (if existing). Extracting also does not require **root** privileges.
 
 ```bash
 wget --content-disposition https://github.com/urbanware-org/wideredist/archive/${version}.tar.gz
@@ -127,9 +129,29 @@ The remaining files from the extracted archive as well as the archive itself are
 rm -fR wideredist-${version}
 ```
 
+Switch to the target directory and list its content:
+
+```bash
+cd /usr/local/opt/wideredist
+ls -l
+```
+
+There should be four files:
+
+*   `wideredist.sh` (the server-side script file)
+*   `wideredist.conf` (the corresponding config file)
+*   `wideredist.conf.default` (the sample config file containing the default values)
+*   `wideredist.urls` (the config file containing the download URLs)
+
+The script file should already be executable. If not (for whatever reason), run the following command to set the executable flag:
+
+```bash
+chmod +x wideredist.sh
+```
+
 ### Configuration
 
-Edit the `/usr/local/opt/wideredist/wideredist.conf` file. You can find the following line there:
+Edit the file `wideredist.conf`. Inside that file you can set the directory where the definition files should be downloaded to. This directory is set to `/var/www/html/defender`, which is the path used by *Linux* per default:
 
 ```bash
 definition_path="/var/www/html/defender"
@@ -141,15 +163,17 @@ Change it as follows:
 definition_path="/usr/local/www/defender"
 ```
 
+Adjust the settings in the file so they satisfy your needs (e.g. proxy settings, if required). Maybe you don't have to change anything else, but that depends on your environment.
+
 Save the file and exit.
 
-### Function test
-
-After finishing the configuration steps, run the *WiDeRedist* server-side script as follows:
+Now, manually run the script to see if it works as expected:
 
 ```bash
-/usr/local/opt/wideredist/wideredist.sh
+./wideredist.sh
 ```
+
+In case the download fails, check if the settings inside `wideredist.conf` are correct and that the system is able to access the internet.
 
 [Top](#)
 
