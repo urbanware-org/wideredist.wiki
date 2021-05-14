@@ -177,11 +177,11 @@ In case the download fails, check if the settings inside `wideredist.conf` are c
 
 ## Cronjob
 
-Finally, you may add a cronjob to `/etc/crontab` to automatically download the latest definitions, e.g. each hour:
+Finally, you may add a cronjob to `/etc/crontab` to automatically download the latest definitions, e.g. every two hours:
 
 ```bash
 # Download and redistribute latest Windows Defender definitions
-*/5	*	*	*	*	root	/usr/local/opt/wideredist/wideredist.sh &>/dev/null
+00	*/2	*	*	*	root	/usr/local/opt/wideredist/wideredist.sh &>/dev/null
 ```
 
 Nevertheless, it is recommended to run the script manually once in a while as it returns if a newer version is available.
