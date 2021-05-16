@@ -163,7 +163,7 @@ definition_path="/usr/local/www/defender"
 
 Adjust the further settings in the file so they satisfy your needs (e.g. proxy settings, if required). Maybe you don't have to change anything else, but that depends on your environment.
 
-Save the file and exit.
+Save and close the file.
 
 Now, manually run the script to see if it works as expected:
 
