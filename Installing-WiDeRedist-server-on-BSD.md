@@ -13,7 +13,7 @@
 
 ## Permission notice
 
-You will need **root** privileges for most installation and configuration steps, so this tutorial assumes that the user is logged in as **root**.
+You will need **superuser privileges** for most installation and configuration steps, so this tutorial assumes that the user is logged in as **root**.
 
 [Top](#)
 
