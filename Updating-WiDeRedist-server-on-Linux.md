@@ -10,7 +10,7 @@
 
 ## Permission notice
 
-You will need **root** privileges for the installation and configuration steps.
+You will need **superuser privileges** for the installation and configuration steps.
 
 In the installation steps, `sudo` is being used to execute certain commands which can be omitted in case you already are logged in as **root**.
 
