@@ -11,7 +11,7 @@
 
 ## Permission notice
 
-You will need **root** privileges for most installation and configuration steps.
+You will need **superuser privileges** for most installation and configuration steps.
 
 In the installation steps, `sudo` is being used to execute certain commands which can be omitted in case you already are logged in as **root**.
 
@@ -78,7 +78,7 @@ Set a variable that contains the version number. For example, to download versio
 version="1.4.4"
 ```
 
-As already mentioned, **root** privileges are required for the installation and configuration, however, it is recommended to download the file as a user without those (if existing). For this reason there is no `sudo` before the `wget` command. Extracting also does not require **root** privileges.
+As already mentioned, **superuser privileges** are required for the installation and configuration, however, it is recommended to download the file as a user without those (if existing). For this reason there is no `sudo` before the `wget` command. Extracting also does not require **superuser privileges**.
 
 ```bash
 wget --content-disposition https://github.com/urbanware-org/wideredist/archive/${version}.tar.gz
