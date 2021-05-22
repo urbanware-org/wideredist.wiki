@@ -9,7 +9,9 @@
     * [Updating *WiDeRedist* server](Updating-WiDeRedist-server-on-Linux)
 
 * *BSD*
-    * [Installing *WiDeRedist* server](Installing-WiDeRedist-server-on-BSD)
+    * Installing *WiDeRedist* server
+        * *[FreeBSD](Installing-WiDeRedist-server-on-FreeBSD)*
+        * *[OpenBSD](Installing-WiDeRedist-server-on-OpenBSD)*
     * [Updating *WiDeRedist* server](Updating-WiDeRedist-server-on-BSD)
 
 * [Exit codes](WiDeRedist-server-side-exit-codes)
