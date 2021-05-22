@@ -1,4 +1,4 @@
-# Installing *WiDeRedist* server on *BSD*
+# Installing *WiDeRedist* server on *FreeBSD*
 
 :smiling_imp: This guide was written for *FreeBSD* 13 and it uses the *nginx* web server.
 
