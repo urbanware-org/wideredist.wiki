@@ -80,7 +80,7 @@ Create a temporary test file inside the root directory of the web server:
 touch /var/www/html/defender/test
 ```
 
-Now you can test if the web server works by opening a browser and navigating to the corresponding URL, for example `http://192.168.2.1:8080`. You should see a typical index page with the heading `Index of /` there and the `test` file listed below.
+Now you can locally test if the web server works by opening a browser and navigating to `localhost:8080`. You can also test the server from a different system in the same network by navigating to the corresponding URL, for example `http://192.168.2.1:8080`. In both cases you should see a typical index page with the heading `Index of /` there and the `test` file listed below.
 
 After that, you can remove the temporary file again:
 
