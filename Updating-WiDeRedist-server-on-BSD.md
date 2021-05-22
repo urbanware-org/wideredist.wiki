@@ -41,7 +41,7 @@ cd /usr/local/opt/wideredist
 mv wideredist.conf wideredist.conf.backup
 ```
 
-Then, download the latest version, extract the archive and copy the relevant files into the target directory as described in the [installation instructions](https://github.com/urbanware-org/wideredist/wiki/Installing-WiDeRedist-server-on-BSD#server-side-script-and-config).
+Then, download the latest version, extract the archive and copy the relevant files into the target directory as described in the installation instructions (depending on your environment for *[FreeBSD](Installing-WiDeRedist-server-on-FreeBSD)* or *[OpenBSD](Installing-WiDeRedist-server-on-OpenBSD)*).
 
 After that you have restore your previously backed up config.
 
