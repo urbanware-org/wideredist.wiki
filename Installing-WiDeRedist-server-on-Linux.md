@@ -70,15 +70,17 @@ sudo rm -f /var/www/html/defender/test
 
 ## Server-side script and config
 
-First, download the latest *WiDeRedist* version.
+First, get the version number of the [latest release](https://github.com/urbanware-org/wideredist/releases/latest) and set the variable `version` with that value.
 
-Set a variable that contains the version number. For example, to download version **1.4.4** use the following command (without any spaces).
+For example, if the latest version is **1.4.4** use the following command (without any spaces).
 
 ```bash
 version="1.4.4"
 ```
 
 As already mentioned, **superuser privileges** are required for the installation and configuration, however, it is recommended to download the file as a user without those (if existing). For this reason there is no `sudo` before the `wget` command. Extracting also does not require **superuser privileges**.
+
+Download the *WiDeRedist* version as follows:
 
 ```bash
 wget --content-disposition https://github.com/urbanware-org/wideredist/archive/${version}.tar.gz
