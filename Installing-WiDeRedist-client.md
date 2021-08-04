@@ -27,13 +27,9 @@ Create two directories on your system (for example):
 *   `C:\Defender` (where the *Windows Defender* definitions will be stored in)
 *   `C:\Tools\WiDeRedist` (the directory that contains the script files)
 
-Download the latest *WiDeRedist* version (in this example version **1.4.4**) from *GitHub* using this link:
+Download the [latest version](https://github.com/urbanware-org/wideredist/releases/latest) of *WiDeRedist*.
 
-```
-https://github.com/urbanware-org/wideredist/archive/1.4.4.zip
-``` 
-
-Extract the archive and copy the contents from the `client` directory
+Extract the downloaded archive and copy the contents from the `client` directory
 
 *   `DefenderUpdate.ps1` (the client-side script file)
 *   `Update.ini` (the corresponding config file)
