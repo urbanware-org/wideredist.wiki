@@ -94,13 +94,15 @@ rm -f /var/www/html/defender/test
 
 ### Download and extract the archive
 
-Set a variable that contains the version number. For example, to download version **1.4.4** use the following command (without any spaces).
+First, get the version number of the [latest release](https://github.com/urbanware-org/wideredist/releases/latest) and set the variable `version` with that value.
+
+For example, if the latest version is **1.4.4** use the following command (without any spaces).
 
 ```bash
 version="1.4.4"
 ```
 
-Now, download the latest *WiDeRedist* version:
+Download the *WiDeRedist* version as follows:
 
 ```bash
 wget --content-disposition https://github.com/urbanware-org/wideredist/archive/${version}.tar.gz
