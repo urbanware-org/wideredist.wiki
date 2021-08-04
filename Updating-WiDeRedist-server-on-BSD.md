@@ -43,7 +43,7 @@ mv wideredist.conf wideredist.conf.backup
 
 Then, download the latest version, extract the archive and copy the relevant files into the target directory as described in the installation instructions (depending on your environment for *[FreeBSD](Installing-WiDeRedist-server-on-FreeBSD)* or *[OpenBSD](Installing-WiDeRedist-server-on-OpenBSD)*).
 
-After that you have restore your previously backed up config.
+After that you have to restore your previously backed up config.
 
 ```bash
 mv -f wideredist.conf.backup wideredist.conf
