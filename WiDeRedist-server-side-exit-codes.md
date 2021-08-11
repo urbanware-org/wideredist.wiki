@@ -12,6 +12,7 @@ There are several return values from the server-side script to determine its sta
 | 5      | :x:                  | Access denied on (...), most likely a permission issue               |
 | 6      | :x:                  | Failed to create the definition path, most likely a permission issue |
 | 7      | :x:                  | Required tool does not seem to be installed                          |
+| 254    | :x:                  | Unexpected command-line argument given                               |
 | 255    | :information_source: | Another instance of *WiDeRedist* is already running                  |
 
 [Top](#)
