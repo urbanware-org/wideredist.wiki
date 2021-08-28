@@ -13,8 +13,8 @@ Before installing the *WiDeRedist* client, the corresponding *WiDeRedist* server
 
 There are two software requirements which already are pre-installed on current *Windows* operating systems:
 
-*   *Windows Defender*
-*   *PowerShell*
+*   *Windows* 7 or higher with 32-bit or 64-bit architecture
+*   *PowerShell* 2.0 or higher
 
 [Top](#)
 
