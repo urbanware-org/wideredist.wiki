@@ -21,10 +21,10 @@ You will need **superuser privileges** for most installation and configuration s
 
 The project does not have many requirements:
 
-*   Some web server such as *Apache* or *nginx* (latter has been used in development and in this guide).
-*   The `rsync` package (should already be pre-installed).
-*   The `wget` package (must be installed manually).
-*   The *Bash* shell (must be installed manually).
+*   Some web server such as *Apache* or *nginx* (latter has been used in development and in this guide)
+*   The `rsync` package (should already be pre-installed)
+*   The `wget` package (must be installed manually)
+*   The *Bash* shell (must be installed manually)
 
 Simply install them using the package manager:
 
