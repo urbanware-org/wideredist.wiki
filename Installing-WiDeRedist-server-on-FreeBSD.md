@@ -102,6 +102,8 @@ For example, if the latest version is **1.5.1** use the following command (witho
 version="1.5.1"
 ```
 
+As already mentioned, **superuser privileges** are required for the installation and configuration. However, it is recommended to download the file as a user **without** those (if existing).
+
 Download the *WiDeRedist* version as follows:
 
 ```bash
