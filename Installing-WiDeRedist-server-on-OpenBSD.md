@@ -96,10 +96,10 @@ rm -f /var/www/html/defender/test
 
 First, get the version number of the [latest release](https://github.com/urbanware-org/wideredist/releases/latest) and set the variable `version` with that value.
 
-For example, if the latest version is **1.4.4** use the following command (without any spaces).
+For example, if the latest version is **1.5.1** use the following command (without any spaces).
 
 ```bash
-version="1.4.4"
+version="1.5.1"
 ```
 
 Download the *WiDeRedist* version as follows:
