@@ -78,7 +78,7 @@ For example, if the latest version is **1.5.1** use the following command (witho
 version="1.5.1"
 ```
 
-As already mentioned, **superuser privileges** are required for the installation and configuration. However, it is recommended to download the file as a non-supervisor user **without** those (if existing). For this reason there is no `sudo` before the `wget` command. Extracting also does not require superuser privileges.
+As already mentioned, **superuser privileges** are required for the installation and configuration. However, it is recommended to download the file as a user **without** those (if existing). For this reason there is no `sudo` before the `wget` command. Extracting also does not require superuser privileges.
 
 Download the *WiDeRedist* version as follows:
 
