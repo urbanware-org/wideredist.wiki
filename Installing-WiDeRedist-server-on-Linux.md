@@ -26,6 +26,38 @@ The project does not have many requirements:
 *   The `wget` package (should already be pre-installed, also depending on the distribution)
 *   The *Bash* shell (default in most *Linux* distributions)
 
+### Installation
+
+Simply install the packages mentioned above using the corresponding package manager of your distribution. 
+
+#### Debian and derivates (e.g. Ubuntu and Mint)
+
+You can either go with `apt`
+
+```bash
+sudo apt install bash nginx rsync wget
+```
+
+or the old-fashioned way using `apt-get`:
+
+```bash
+sudo apt-get install bash nginx rsync wget
+```
+
+#### Red Hat derivates (e.g. RHEL, CentOS, and Fedora)
+
+You can either go with `dnf`
+
+```bash
+sudo dnf install bash nginx rsync wget
+```
+
+or the old-fashioned way using `yum` (predecessor of `dnf`):
+
+```bash
+sudo yum install bash nginx rsync wget
+```
+
 [Top](#)
 
 ## Web server
