@@ -46,7 +46,7 @@ or the old-fashioned way using `apt-get`:
 sudo apt-get install bash nginx rsync wget
 ```
 
-#### Red Hat derivates (e.g. RHEL, CentOS, and Fedora)
+#### Red Hat derivates (e.g. RHEL, CentOS and Fedora)
 
 You can either go with `dnf`
 
