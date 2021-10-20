@@ -60,7 +60,7 @@ or the old-fashioned way using `yum` (predecessor of `dnf`):
 sudo yum install bash nginx rsync wget
 ```
 
-#### openSUSE
+#### SuSE Linux derivates (e.g. SLES and openSUSE)
 
 Install the packages using `zypper`:
 
