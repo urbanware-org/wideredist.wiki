@@ -32,7 +32,7 @@ Simply install the packages mentioned above using the corresponding package mana
 
 Some examples can be found below.
 
-#### Debian and derivates (e.g. Ubuntu and Mint)
+#### Debian and derivates (e.g. Ubuntu and Linux Mint)
 
 You can either go with `apt`
 
