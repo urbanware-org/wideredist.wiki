@@ -28,7 +28,9 @@ The project does not have many requirements:
 
 ### Installation
 
-Simply install the packages mentioned above using the corresponding package manager of your distribution. 
+Simply install the packages mentioned above using the corresponding package manager of your distribution.
+
+Some examples:
 
 #### Debian and derivates (e.g. Ubuntu and Mint)
 
