@@ -30,7 +30,7 @@ The project does not have many requirements:
 
 Simply install the packages mentioned above using the corresponding package manager of your distribution.
 
-Some examples:
+Some examples can be found below.
 
 #### Debian and derivates (e.g. Ubuntu and Mint)
 
@@ -58,6 +58,14 @@ or the old-fashioned way using `yum` (predecessor of `dnf`):
 
 ```bash
 sudo yum install bash nginx rsync wget
+```
+
+#### openSUSE
+
+Install the packages using `zypper`:
+
+```
+sudo zypper install bash nginx rsync wget
 ```
 
 [Top](#)
