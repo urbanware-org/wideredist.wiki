@@ -88,7 +88,13 @@ server {
 }
 ```
 
-When finished, restart the web server and create the corresponding directory
+When finished, restart the web server (usually via `systemctl`)
+
+```bash
+sudo systemctl restart nginx
+```
+
+and create the corresponding directory
 
 ```bash
 sudo mkdir -p /var/www/html/defender
