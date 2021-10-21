@@ -32,7 +32,7 @@ Simply install the packages mentioned above using the corresponding package mana
 
 Some examples can be found below.
 
-#### Debian and derivates (e.g. Ubuntu and Linux Mint)
+#### *Debian* and derivates (e.g. *Ubuntu* and *Linux Mint*)
 
 You can either go with `apt`
 
@@ -46,7 +46,7 @@ or the old-fashioned way using `apt-get`:
 sudo apt-get install bash nginx rsync wget
 ```
 
-#### Red Hat derivates (e.g. RHEL, CentOS and Fedora)
+#### *Red Hat* derivates (e.g. *RHEL*, *CentOS* and *Fedora*)
 
 You can either go with `dnf`
 
@@ -60,7 +60,7 @@ or the old-fashioned way using `yum` (predecessor of `dnf`):
 sudo yum install bash nginx rsync wget
 ```
 
-#### SuSE Linux derivates (e.g. SLES and openSUSE)
+#### *SuSE Linux* derivates (e.g. *SLES* and *openSUSE*)
 
 Install the packages using `zypper`:
 
