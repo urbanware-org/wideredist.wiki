@@ -26,7 +26,7 @@ The project does not have many requirements:
 *   The `wget` package (should already be pre-installed, also depending on the distribution)
 *   The *Bash* shell (default in most *Linux* distributions)
 
-### Installation
+### Package installation
 
 Simply install the packages mentioned above using the corresponding package manager of your distribution.
 
