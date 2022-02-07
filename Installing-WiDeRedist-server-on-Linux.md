@@ -160,12 +160,13 @@ cd /opt/wideredist
 ls -l
 ```
 
-There should be four files:
+There should be seven files:
 
 *   `wideredist.sh` (the server-side script file)
 *   `wideredist.conf` (the corresponding config file)
 *   `wideredist.conf.default` (the sample config file containing the default values)
 *   `wideredist.urls` (the config file containing the download URLs)
+*   `CHANGELOG`, `LICENSE` and `README`
 
 The script file should already be executable. If not (for whatever reason), run the following command to set the executable flag:
 
