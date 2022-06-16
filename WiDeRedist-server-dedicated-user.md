@@ -1,1 +1,1 @@
-# Dedicated user for running *WiDeRedist* server-side script
+# Dedicated user for running the server-side script
