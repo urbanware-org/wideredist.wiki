@@ -1,1 +1,0 @@
-# Dedicated user for running the server-side script

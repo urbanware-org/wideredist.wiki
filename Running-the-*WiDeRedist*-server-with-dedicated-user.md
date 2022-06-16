@@ -1,0 +1,1 @@
+# Running the *WiDeRedist* server with dedicated user
