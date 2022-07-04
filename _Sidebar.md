@@ -14,7 +14,6 @@
         * *[OpenBSD](Installing-WiDeRedist-server-on-OpenBSD)*
     * [Updating *WiDeRedist* server](Updating-WiDeRedist-server-on-BSD)
 
-* [Running with dedicated user](Running-the-WiDeRedist-server-with-dedicated-user)
 * [Exit codes](WiDeRedist-server-side-exit-codes)
 
 **Client side**
