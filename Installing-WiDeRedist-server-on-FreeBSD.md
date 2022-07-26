@@ -19,17 +19,19 @@ You will need **superuser privileges** for most installation and configuration s
 
 ## Requirements
 
-The project does not have many requirements:
+The project does not have many requirements. Some of them may already be pre-installed.
 
 *   Some web server such as *Apache* or *nginx* (latter has been used in development and in this guide)
-*   The `rsync` package (should already be pre-installed)
-*   The `wget` package (must be installed manually)
-*   The *Bash* shell (must be installed manually)
+*   The *Bash* shell (must be installed but not be set as the default one)
+*   The following tools or packages:
+    *   `file` (optional, used to verify the MIME type of the downloaded files)
+    *   `rsync`
+    *   `wget`
 
 Simply install them using the package manager:
 
 ```
-pkg install bash nginx rsync wget
+pkg install bash file nginx rsync wget
 ```
 
 [Top](#)
