@@ -19,12 +19,14 @@ In the installation steps, `sudo` is being used to execute certain commands whic
 
 ## Requirements
 
-The project does not have many requirements:
+The project does not have many requirements. Some of them may already be pre-installed, depending on the distribution.
 
 *   Some web server such as *Apache* or *nginx* (latter has been used in development and in this guide)
-*   The `rsync` package (should already be pre-installed, depending on the distribution)
-*   The `wget` package (should already be pre-installed, also depending on the distribution)
 *   The *Bash* shell (default in most *Linux* distributions)
+*   The following tools or packages:
+    *   `file` (optional, used to verify the MIME type of the downloaded files)
+    *   `rsync`
+    *   `wget`
 
 ### Installation
 
