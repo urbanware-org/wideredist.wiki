@@ -39,13 +39,13 @@ Some examples can be found below.
 You can either go with `apt`
 
 ```bash
-sudo apt install bash nginx rsync wget
+sudo apt install bash file nginx rsync wget
 ```
 
 or the old-fashioned way using `apt-get`:
 
 ```bash
-sudo apt-get install bash nginx rsync wget
+sudo apt-get install bash file nginx rsync wget
 ```
 
 #### *Red Hat* derivates (e.g. *RHEL*, *CentOS* and *Fedora*)
@@ -53,13 +53,13 @@ sudo apt-get install bash nginx rsync wget
 You can either go with `dnf`
 
 ```bash
-sudo dnf install bash nginx rsync wget
+sudo dnf install bash file nginx rsync wget
 ```
 
 or the old-fashioned way using `yum` (predecessor of `dnf`):
 
 ```bash
-sudo yum install bash nginx rsync wget
+sudo yum install bash file nginx rsync wget
 ```
 
 #### *SuSE Linux* derivates (e.g. *SLES* and *openSUSE*)
@@ -67,7 +67,7 @@ sudo yum install bash nginx rsync wget
 Install the packages using `zypper`:
 
 ```
-sudo zypper install bash nginx rsync wget
+sudo zypper install bash file nginx rsync wget
 ```
 
 [Top](#)
