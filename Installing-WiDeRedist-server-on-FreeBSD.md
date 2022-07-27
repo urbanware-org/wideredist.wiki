@@ -22,7 +22,7 @@ You will need **superuser privileges** for most installation and configuration s
 The project does not have many requirements. Some of them may already be pre-installed.
 
 *   Some web server such as *Apache* or *nginx* (latter has been used in development and in this guide)
-*   The *Bash* shell (must be installed but not be set as the default one)
+*   The *Bash* shell (must be installed, but it does not have to be set as the default one)
 *   The following tools or packages:
     *   `file` (optional, used to verify the MIME type of the downloaded files)
     *   `rsync`
