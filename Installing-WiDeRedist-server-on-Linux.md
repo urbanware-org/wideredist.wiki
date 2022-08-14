@@ -24,9 +24,9 @@ The project does not have many requirements. Some of them may already be pre-ins
 *   Some web server such as *Apache* or *nginx* (latter has been used in development and in this guide)
 *   The *Bash* shell (default in most *Linux* distributions)
 *   The following tools or packages:
+    *   `curl` or `wget` (latter is used in the installation instructions)
     *   `file` (optional, used to verify the MIME type of the downloaded files)
     *   `rsync`
-    *   `wget`
 
 ### Installation
 
