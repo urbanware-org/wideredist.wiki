@@ -100,7 +100,7 @@ wideredist_update=1
 
 You then should run the script manually and check its output. In case an update is available, *WiDeRedist* downloads it and shows a notice that it will be automatically updated on the next run.
 
-In case an update has been installed, you can see the directory `client` on you web server, which contains the latest version of the client-side script.
+In case an update has been installed, you can see the directory `client` on your web server, which contains the latest version of the client-side script.
 
 [Top](#)
 
@@ -117,8 +117,8 @@ diff wideredist.conf.new wideredist.conf | grep '='
 It returns the differences of the two files. The output looks something like this:
 
 ```bash
-< verify_size=200
-> verify_size=100
+< verify_size=100
+> verify_size=40
 < proxy_address=""
 > proxy_address="192.168.2.100:8080"
 ```
