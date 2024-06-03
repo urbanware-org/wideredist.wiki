@@ -10,13 +10,13 @@
 
 There are only a few exit codes in the client-side script. These were derived from those of the server-side script and are not related to the [event IDs](#event-ids).
 
-| Code   | Status | Description                                                                                           |
-| -----: | :----: | ----------------------------------------------------------------------------------------------------- |
-| -1     | ❌     | All downloads failed (starting the update process does not make any sense)                            |
-| 0      | ✅     | Process successfully completed                                                                        |
-| 1      | ❌     | Process failed (update failed regardless of the download status)                                      |                                
-| 2      | ⚠️     | Process successful even though some definitions could not be downloaded (outdated definitions)        |
-| 255    | ℹ️     | Another instance of the *WiDeRedist* client is already running                                        |
+| Code   | Status                  | Description                                                                                           |
+| -----: | :---------------------: | ----------------------------------------------------------------------------------------------------- |
+| -1     | :x:                     | All downloads failed (starting the update process does not make any sense)                            |
+| 0      | :ballot_box_with_check: | Process successfully completed                                                                        |
+| 1      | :x:                     | Process failed (update failed regardless of the download status)                                      |                                
+| 2      | :warning:               | Process successful even though some definitions could not be downloaded (outdated definitions)        |
+| 255    | :information_source:    | Another instance of the *WiDeRedist* client is already running                                        |
 
 ### Event IDs
 
