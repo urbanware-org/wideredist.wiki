@@ -22,22 +22,22 @@ There are only a few exit codes in the client-side script. These were derived fr
 
 The client-side script also writes its events into the *Windows* event log. 
 
-| ID     | Status               | Description                                                                                           |
-| -----: | :------------------: | ----------------------------------------------------------------------------------------------------- |
-| 100    | :heavy_check_mark:   | Process successfully completed                                                                        |
-| 101    | :information_source: | Update for *WiDeRedist* available                                                                     |
-| 102    | :information_source: | Another instance of the *WiDeRedist* client is already running                                        |
-| 109    | :x:                  | Process failed (update failed regardless of the download status)                                      |
-|        |                      |                                                                                                       |
-| 121    | :warning:            | Config key inside config file is does not exist                                                       |
-| 129    | :warning:            | Config file is missing                                                                                |
-|        |                      |                                                                                                       |
-| 131    | :warning:            | Download of a definition file failed                                                                  |
-| 132    | :information_source: | Download of 32-bit platform definition files skipped                                                  |
-| 138    | :warning:            | At least one download of a definition file failed                                                     |
-| 139    | :x:                  | All definition file downloads failed                                                                  |
-|        |                      |                                                                                                       |
-| 141    | :warning:            | Setting *Windows Defender* preferences failed                                                         |
-| 149    | :x:                  | Definition update of *Windows Defender* failed                                                        |
+| ID     | Status                  | Description                                                                                           |
+| -----: | :---------------------: | ----------------------------------------------------------------------------------------------------- |
+| 100    | :ballot_box_with_check: | Process successfully completed                                                                        |
+| 101    | :information_source:    | Update for *WiDeRedist* available                                                                     |
+| 102    | :information_source:    | Another instance of the *WiDeRedist* client is already running                                        |
+| 109    | :x:                     | Process failed (update failed regardless of the download status)                                      |
+|        |                         |                                                                                                       |
+| 121    | :warning:               | Config key inside config file is does not exist                                                       |
+| 129    | :warning:               | Config file is missing                                                                                |
+|        |                         |                                                                                                       |
+| 131    | :warning:               | Download of a definition file failed                                                                  |
+| 132    | :information_source:    | Download of 32-bit platform definition files skipped                                                  |
+| 138    | :warning:               | At least one download of a definition file failed                                                     |
+| 139    | :x:                     | All definition file downloads failed                                                                  |
+|        |                         |                                                                                                       |
+| 141    | :warning:               | Setting *Windows Defender* preferences failed                                                         |
+| 149    | :x:                     | Definition update of *Windows Defender* failed                                                        |
 
 [Top](#)
