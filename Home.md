@@ -26,7 +26,7 @@ Before version 1.2.0, the definition files were downloaded from *Microsoft* usin
 
 Instead of returning an HTTP error, the server redirects to a web page which tells that the user agent is missing. Therefore, `wget` downloads that HTML file instead of any definition file. So, it fetches the wrong file which succeeds and this leads to the incorrect output.
 
-Newer versions of *WiDeRedist* provide a corresponding user agent string which fixes the problem. If necessary, the string can be modified inside the server-side config file. There also is a file size verification of the downloaded files.
+Newer versions of *WiDeRedist* provide a corresponding user agent string which fixes the problem. If necessary, the string can be modified inside the server-side config file. There also is a file size and MIME type verification of the downloaded files.
 
 However, it is recommended to run either the server-side or client-side script manually once in a while. Since version 1.2.9 both of the scripts return if a newer version is available.
 
