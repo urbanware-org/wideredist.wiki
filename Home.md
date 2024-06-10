@@ -2,7 +2,7 @@
 
 **Table of contents**
 *   [Documentation](#documentation)
-*   [Project state](#project-state)
+*   [Maintenance mode](#maintenance-mode)
 *   [Required update for old versions](#Required-update-for-old-versions)
 
 ----
