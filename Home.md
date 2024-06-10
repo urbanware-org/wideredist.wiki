@@ -2,6 +2,7 @@
 
 **Table of contents**
 *   [Documentation](#documentation)
+*   [Project state](#project-state)
 *   [Required update for old versions](#Required-update-for-old-versions)
 
 ----
@@ -9,6 +10,12 @@
 ## Documentation
 
 See the sidebar on the right for the corresponding usage information page.
+
+[Top](#)
+
+## Project state
+
+As of June 2024, the project has permanently transitioned into maintenance mode. This is a final state, indicating that no further features or enhancements will be introduced in the future. Despite this, the software continues to be actively maintained, with necessary bugfixes and updates provided as needed.
 
 [Top](#)
 
