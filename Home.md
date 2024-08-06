@@ -4,6 +4,7 @@
 *   [Documentation](#documentation)
 *   [Maintenance mode](#maintenance-mode)
 *   [Required update for old versions](#Required-update-for-old-versions)
+*   [Useless facts](#useless-facts)
 
 ----
 
@@ -40,3 +41,10 @@ Newer versions of *WiDeRedist* provide a corresponding user agent string which f
 However, it is recommended to run either the server-side or client-side script manually once in a while. Since version 1.2.9 both of the scripts return if a newer version is available.
 
 [Top](#)
+
+## Useless facts
+
+*   The project name is an abbreviation for ***Wi**ndows* ***De**fender* *Definition* ***Redist**ribution* (the second and thus repetitive "De" from "Definition" was omitted).
+*   Furthermore, the word "wide" can also be associated with the network-wide distribution of the definition files.
+
+[Top](#wideredist-)
