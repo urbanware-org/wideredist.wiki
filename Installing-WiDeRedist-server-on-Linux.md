@@ -76,7 +76,11 @@ sudo zypper install bash file nginx rsync wget
 
 As already mentioned above, you need a web server to provide the downloaded definitions.
 
-Please do not ask me about the base configuration of a web server, as there are plenty how-tos online. Depending on the distribution, the paths and commands for configuring and controlling the services may differ.
+> [!NOTE]
+> For details about its recommended configuration, refer to the web server documentation or various how-tos online.
+Please do not ask me about the base configuration of a web server, as there are plenty how-tos online.
+>
+> Depending on the distribution, the paths and commands for configuring and controlling the services may differ.
 
 Below is a sample site config file for *nginx* listening on port 8080 using `/var/www/html/defender` as document root.
 
