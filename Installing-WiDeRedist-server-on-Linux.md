@@ -78,7 +78,6 @@ As already mentioned above, you need a web server to provide the downloaded defi
 
 > [!NOTE]
 > For details about its recommended configuration, refer to the web server documentation or various how-tos online.
-Please do not ask me about the base configuration of a web server, as there are plenty how-tos online.
 >
 > Depending on the distribution, the paths and commands for configuring and controlling the services may differ.
 
