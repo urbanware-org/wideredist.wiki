@@ -50,6 +50,11 @@ rcctl enable nginx
 
 Then, edit its main config file `/etc/nginx/nginx.conf` with the editor of your choice. Scoll down to the bottom of the file, which ends with a line containing just single curly bracket (`}`).
 
+> [!NOTE]
+> This is a quick-and-dirty example of configuring the web server, though it is **not recommended** to do it this way.
+>
+> For details about its recommended configuration, refer to the web server documentation or various how-tos online.
+
 Above that bracket, add the following lines:
 
 ```nginx
