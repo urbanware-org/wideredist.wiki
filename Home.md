@@ -18,7 +18,7 @@ See the sidebar on the right for the corresponding usage information page.
 
 As of June 2024, the project has permanently transitioned into maintenance mode. This is a final state, indicating that no further features or enhancements will be introduced in the future.
 
-Despite this, the software **continues to be actively maintained**, with necessary bugfixes and updates provided as needed.
+Despite this, the software **continues to be actively maintained**, with necessary bugfixes, updates and compatibility upgrades provided as needed.
 
 [Top](#)
 
