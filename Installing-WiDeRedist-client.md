@@ -13,14 +13,12 @@ Before installing the *WiDeRedist* client, the corresponding *WiDeRedist* server
 
 There are two software requirements which already are pre-installed on current *Windows* operating systems:
 
-*   *Windows* 7 or higher with 32-bit or 64-bit architecture
+*   *Windows 7* and above or *Windows Server 2016* and above
 *   *PowerShell* 2.0 or higher
 
 [Top](#)
 
 ## Client-side script and config
-
-The *PowerShell* script has been developed on *Windows Server 2016* and successfully tested on that operating system as well as *Windows 10* so far.
 
 Create two directories on your system (for example):
 
