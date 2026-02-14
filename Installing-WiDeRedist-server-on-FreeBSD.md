@@ -132,7 +132,7 @@ mkdir -p /usr/local/opt/wideredist
 mv wideredist-${version}/server/* /usr/local/opt/wideredist/
 ```
 
-The remaining files from the extracted archive as well as the archive itself are useless and can be deleted again:
+The remaining files from the extracted archive as well as the archive itself can be deleted again:
 
 ```bash
 rm -fR wideredist-${version}
