@@ -152,7 +152,7 @@ sudo mkdir /opt/wideredist
 sudo mv wideredist-${version}/server/* /opt/wideredist/
 ```
 
-The remaining files from the extracted archive as well as the archive itself are useless and can be deleted again:
+The remaining files from the extracted archive as well as the archive itself can be deleted again:
 
 ```bash
 sudo rm -fR wideredist-${version}*
