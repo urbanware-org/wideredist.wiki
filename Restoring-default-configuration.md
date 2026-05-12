@@ -1,6 +1,6 @@
 # Restoring default configuration
 
-This restores the default values for the *Windows Defender* definition sources.
+The following *PowerShell* commands restore the default values for the *Windows Defender* definition sources, which are changed by *WiDeRedist*.
 
 ```powershell
 Remove-MpPreference -SignatureFallbackOrder
