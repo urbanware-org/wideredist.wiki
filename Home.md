@@ -2,6 +2,7 @@
 
 **Table of contents**
 *   [Documentation](#documentation)
+*   [*WiDeRedist* update scope](#wideredist-update-scope)
 *   [Maintenance mode](#maintenance-mode)
 *   [Required update for old versions](#Required-update-for-old-versions)
 *   [Useless facts](#useless-facts)
@@ -11,6 +12,18 @@
 ## Documentation
 
 See the sidebar on the right for the corresponding usage information page.
+
+[Top](#)
+
+## *WiDeRedist* update scope
+
+As a matter of fact, *WiDeRedist* updates only the *Microsoft Defender* virus definitions and scan engine, but does **not** update the *Microsoft Defender* platform itself.
+
+The *Microsoft Defender* platform is updated separately through the latest *Microsoft Defender Antivirus* platform update (`KB4052623`), which can be deployed via *Windows Update*, *WSUS*, *Microsoft Configuration Manager*, or another supported deployment method.
+
+Although *WiDeRedist* continues to update the virus definitions and scan engine on systems with an outdated platform, running an outdated *Microsoft Defender* platform may result in missing new features, bug fixes, reliability improvements, security enhancements, reduced compatibility with newer *Defender* components, and, over time, limited support for future security intelligence updates.
+
+For optimal protection, compatibility, and support, keep the *Microsoft Defender* platform up to date in addition to regularly updating the virus definitions and scan engine using *WiDeRedist*.
 
 [Top](#)
 
