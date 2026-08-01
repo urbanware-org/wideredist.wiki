@@ -37,7 +37,7 @@ Despite this, the project **continues to be actively maintained**, with necessar
 
 ## Download issue in older versions
 
-Before version **1.2.0** there is an issue downloading the definitions from *Microsoft*. The reason why the downloads do not work properly (or at all) is actually quite simple.
+Before version 1.2.0 there is an issue downloading the definitions from *Microsoft*. The reason why the downloads do not work properly (or at all) is actually quite simple.
 
 In the older versions the issue lies inside the server-side script file. When running the server-side script, it usually returns that the downloads are completed successfully if so.
 
