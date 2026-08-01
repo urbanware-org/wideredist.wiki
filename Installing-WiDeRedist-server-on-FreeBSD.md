@@ -50,10 +50,10 @@ sysrc nginx_enable=YES
 
 Then, edit its main config file `/usr/local/etc/nginx/nginx.conf` with the editor of your choice. Scoll down to the bottom of the file, which ends with a line containing just single curly bracket (`}`).
 
-> [!NOTE]
+> [!IMPORTANT]
 > This is a quick-and-dirty example of configuring the web server, though it is **not recommended** to do it this way.
 >
-> For details about its recommended configuration, refer to the web server documentation or various how-tos online.
+> For details about its recommended, proper and secure configuration, refer to the web server documentation or various how-tos online.
 
 Above that bracket, add the following lines:
 
