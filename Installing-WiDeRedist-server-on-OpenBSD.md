@@ -184,6 +184,6 @@ Finally, you may add a cronjob to `/var/cron/tabs/root` to automatically downloa
 0	*/2	*	*	*	/usr/local/opt/wideredist/wideredist.sh &>/dev/null
 ```
 
-Nevertheless, it is recommended to run the script manually once in a while as it returns if a newer version is available.
+Nevertheless, it is recommended to run the script manually once in a while as it returns if a newer version is available, unless the update check is disabled.
 
 [Top](#)
