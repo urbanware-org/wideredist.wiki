@@ -126,7 +126,7 @@ sudo rm -f /var/www/html/defender/test
 
 ## Server-side script and config
 
-First, get the version number of the [latest release](https://github.com/urbanware-org/wideredist/releases/latest) and set the `version` variable as follows (without any spaces). For example, if **1.6.5** is the latest version:
+First, get the version number of the [latest release](https://github.com/urbanware-org/wideredist/releases/latest) and set the `version` variable as follows (without any spaces). For example, with version **1.6.5**, use:
 
 ```bash
 version="1.6.5"
