@@ -180,7 +180,7 @@ In case the download fails, check if the settings inside `wideredist.conf` are c
 Finally, you may add a cronjob to `/var/cron/tabs/root` to automatically download the latest definitions, e.g. every two hours:
 
 ```bash
-# Download and redistribute latest Microsoft Defender definitions
+# Download and redistribute latest Microsoft Defender Antivirus definitions
 0	*/2	*	*	*	/usr/local/opt/wideredist/wideredist.sh &>/dev/null
 ```
 
