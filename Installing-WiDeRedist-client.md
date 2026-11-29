@@ -22,7 +22,7 @@ There are two software requirements which already are pre-installed on current *
 
 Create two directories on your system (for example):
 
-*   `C:\Defender` (where the *Microsoft Defender* definitions will be stored in)
+*   `C:\Defender` (where the *Microsoft Defender Antivirus* definitions will be stored in)
 *   `C:\Tools\WiDeRedist` (the directory that contains the script files)
 
 Download the [latest version](https://github.com/urbanware-org/wideredist/releases/latest) of *WiDeRedist*.
@@ -50,7 +50,7 @@ In case the download fails, check the configuration of the web server as well as
 
 ## Scheduled update task
 
-In order to automatically update the *Microsoft Defender* definitions, you may use the *Windows* task scheduler to setup the update cycles. Notice that the task must be executed with an account that has **administrative privileges** as well as the preference **Run whether user is logged on or not** enabled.
+In order to automatically update the *Microsoft Defender Antivirus* definitions, you may use the *Windows* task scheduler to setup the update cycles. Notice that the task must be executed with an account that has **administrative privileges** as well as the preference **Run whether user is logged on or not** enabled.
 
 For the task scheduler, the command to execute requires the full path to `powershell.exe`, so it looks like this:
 
