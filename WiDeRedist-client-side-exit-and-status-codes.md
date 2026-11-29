@@ -37,7 +37,7 @@ The client-side script also writes its events into the *Windows* event log.
 | 138    | :warning:               | At least one download of a definition file failed                                                     |
 | 139    | :x:                     | All definition file downloads failed                                                                  |
 |        |                         |                                                                                                       |
-| 141    | :warning:               | Setting *Windows Defender* preferences failed                                                         |
-| 149    | :x:                     | Definition update of *Windows Defender* failed                                                        |
+| 141    | :warning:               | Setting *Microsoft Defender* preferences failed                                                       |
+| 149    | :x:                     | Definition update of *Microsoft Defender* failed                                                      |
 
 [Top](#)
